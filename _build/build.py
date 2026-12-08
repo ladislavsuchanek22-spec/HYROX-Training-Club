@@ -8,6 +8,7 @@ import net
 import raceprep
 import workshops
 import finder
+import competitors
 
 STYLE = open(sys.argv[1]).read().replace('url("img/sled.webp")', 'url("/img/sled.webp")')
 OUT = sys.argv[2]
@@ -604,6 +605,7 @@ def page(lang):
 {raceprep.RP_CSS}
 {workshops.CSS}
 {INVITE_CSS}
+{competitors.CSS}
 <style>body{{margin:0}}[hidden]{{display:none!important}}</style>
 <script>if(/(invite|recovery|confirmation|email_change)_token=/.test(location.hash))location.replace("/portal/"+location.hash)</script>
 {workshops.jsonld()}
@@ -694,7 +696,7 @@ def page(lang):
       <div class="prog-note"><span class="ic">↻</span><p>{t["pr_note"]}</p></div>
     </div>
   </section>
-
+{competitors.section(lang)}
   {raceprep.promo(lang)}
   <section class="race" id="zavod">
     <div class="wrap">
@@ -916,7 +918,7 @@ def timetable_html(keys, loc):
             ds = d.isoformat()
             slots = "".join(
                 f'<a class="tt-slot{" tt-ev" if "experience" in r["name"].lower() else ""}" href="{cal}?day={d.strftime("%d.%m.%Y")}&amp;view=DayByHour" target="_blank" rel="noopener">{r["start"]}–{r["end"]}'
-                + ('<small>HYROX Experience</small>' if "experience" in r["name"].lower() else "") + "</a>"
+                + ('<small>HYROX Experience</small>' if "experience" in r["name"].lower() else "") + ('<small>for Competitors</small>' if "competitor" in r["name"].lower() else "") + "</a>"
                 for r in rows if r["date"] == ds)
             cols.append(f'<div class="tt-day"><b>{TT_DAYS[d.weekday()]} {d.day}. {d.month}.</b>{slots or "<span class=\"tt-none\">–</span>"}</div>')
         blocks.append(f'''<div class="tt-club">
@@ -932,6 +934,7 @@ def timetable_html(keys, loc):
         <p class="lead">HYROX lekce na nejbližších 7 dní ({d0.day}. {d0.month}. – {d1.day}. {d1.month}.), aktualizováno {upd.day}. {upd.month}. {upd.year}. Kliknutím na čas otevřeš rezervaci. Rezervovat můžeš 48 hodin předem v aplikaci Moje Form Factory nebo online.</p>
       </div>
       {"".join(blocks)}
+      {competitors.city_block() if ("prague3" in keys or "prague5" in keys) else ""}
     </div>
   </section>
 '''
@@ -1016,6 +1019,7 @@ def city_page(slug):
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@300;400;500;700;800&display=swap">
 {STYLE}
 {EXTRA_CSS}
+{competitors.CSS}
 <style>body{{margin:0}}[hidden]{{display:none!important}}.hero h1{{font-size:clamp(48px,9vw,120px)}}</style>
 </head>
 <body>
