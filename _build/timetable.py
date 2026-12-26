@@ -18,7 +18,7 @@ CLUBS = {
     "brno": "https://campusbrno.formfactory.cz/calendar",
     "ostrava": "https://hrabova.formfactory.cz/calendar",
 }
-DAYS = 7
+DAYS = 14  # web ukazuje 7 dní; když klub nemá v týdnu lekce (svátky), ukáže další týden
 OUT = Path(__file__).with_name("timetable.json")
 
 

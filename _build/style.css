@@ -221,5 +221,7 @@ footer a{color:var(--fg)}
 .tt-slot small{display:block;font:600 11px/1.2 var(--f-body);color:var(--muted);text-transform:none}
 .tt-ev{border-left-color:var(--blue)}
 .tt-none{color:var(--muted)}
+.tt-note{margin:0 0 12px;color:var(--muted)}
+.tt-note a{color:var(--fg)}
 @media (max-width:900px){.tt-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 </style>

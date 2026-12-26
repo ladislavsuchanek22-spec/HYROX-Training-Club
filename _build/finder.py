@@ -66,7 +66,7 @@ F = {
      ("time","Kdy ti to nejvíc sedí?",[("am","Ráno","do 9:00"),("day","Přes den","9:00–16:00"),("pm","Večer","od 16:00"),("any","Je mi to jedno","")]),
      ("exp","Jakou máš zkušenost?",[("zero","Začínám od nuly",""),("fit","Trénuju, ale HYROX ne",""),("htc","HYROX lekce znám",""),("race","Závodím","")]),
      ("gap","Co ti chybí nejvíc?",[("run","Výdrž a běh",""),("str","Síla",""),("tech","Technika na stanicích",""),("pace","Závodní tempo a hlava",""),("all","Nevím, chci všechno","")]),
-     ("goal","Míříš na závod?",[("soon","Ano, do 12 týdnů",""),("later","Ano, ale později",""),("no","Zatím ne",""),("ffg","Láká mě Form Factory Games","23. 1. 2027 · Vinohradská")]),
+     ("goal","Míříš na závod?",[("soon","Ano, do 12 týdnů",""),("later","Ano, ale později",""),("no","Zatím ne",""),("ffg","Láká mě Form Factory Hybrid Games","Praha 23. 1. · Brno 24. 1.")]),
      ("member","Jsi členem Form Factory?",[("yes","Ano",""),("no","Ne","")])],
   r_eyebrow="Tvůj klub", slots_h="Nejbližší lekce", slots_none="V tomhle čase teď lekci nemáme. Nejbližší termíny:", slots_empty="Rozvrh na tyhle dny ještě není venku. Mrkni do kalendáře klubu.",
   book="Rezervovat", fmt_h="Na co se zaměřit",
@@ -76,7 +76,7 @@ F = {
   t_member=("Ještě nejsi členem?","První vstup do Form Factory."),
   t_rp=("12 Weeks Race Prep","Do závodu méně než 12 týdnů? Připrav se systematicky."),
   t_sim=("HYROX simulace","Zjisti, kde jsi a co trénovat."),
-  t_ffg=("Form Factory Games","23. 1. 2027 · individuální závod ve Form Factory Vinohradská."),
+  t_ffg=("Form Factory Hybrid Games","Praha 23. 1. (Vinohradská) a Brno 24. 1. 2027 (Campus) · závod jednotlivců."),
   days=["Po","Út","St","Čt","Pá","So","Ne"], today="Dnes", tomorrow="Zítra",
  ),
  "en": dict(
@@ -87,7 +87,7 @@ F = {
      ("time","When suits you best?",[("am","Morning","before 9:00"),("day","Daytime","9:00–16:00"),("pm","Evening","from 16:00"),("any","I don't mind","")]),
      ("exp","How experienced are you?",[("zero","Starting from zero",""),("fit","I train, but not HYROX",""),("htc","I know HYROX classes",""),("race","I race","")]),
      ("gap","What are you missing most?",[("run","Endurance and running",""),("str","Strength",""),("tech","Station technique",""),("pace","Race pace and mindset",""),("all","Not sure, I want it all","")]),
-     ("goal","Are you aiming for a race?",[("soon","Yes, within 12 weeks",""),("later","Yes, but later",""),("no","Not yet",""),("ffg","Form Factory Games sounds good","23 Jan 2027 · Vinohradská")]),
+     ("goal","Are you aiming for a race?",[("soon","Yes, within 12 weeks",""),("later","Yes, but later",""),("no","Not yet",""),("ffg","Form Factory Hybrid Games sounds good","Prague 23 Jan · Brno 24 Jan")]),
      ("member","Are you a Form Factory member?",[("yes","Yes",""),("no","No","")])],
   r_eyebrow="Your club", slots_h="Next classes", slots_none="No class at that time right now. Next ones:", slots_empty="The timetable for these days isn't out yet. Check the club calendar.",
   book="Book", fmt_h="What to focus on",
@@ -97,7 +97,7 @@ F = {
   t_member=("Not a member yet?","Your first visit to Form Factory."),
   t_rp=("12 Weeks Race Prep","Race less than 12 weeks out? Prepare systematically."),
   t_sim=None,
-  t_ffg=("Form Factory Games","23 Jan 2027 · individual race at Form Factory Vinohradská."),
+  t_ffg=("Form Factory Hybrid Games","Prague 23 Jan (Vinohradská) and Brno 24 Jan 2027 (Campus) · individual race."),
   days=["Mon","Tue","Wed","Thu","Fri","Sat","Sun"], today="Today", tomorrow="Tomorrow",
  ),
  "de": dict(
@@ -108,7 +108,7 @@ F = {
      ("time","Wann passt es dir am besten?",[("am","Morgens","vor 9:00"),("day","Tagsüber","9:00–16:00"),("pm","Abends","ab 16:00"),("any","Egal","")]),
      ("exp","Wie viel Erfahrung hast du?",[("zero","Ich fange bei null an",""),("fit","Ich trainiere, aber nicht HYROX",""),("htc","Ich kenne HYROX-Kurse",""),("race","Ich starte bei Rennen","")]),
      ("gap","Was fehlt dir am meisten?",[("run","Ausdauer und Laufen",""),("str","Kraft",""),("tech","Technik an den Stationen",""),("pace","Renntempo und Kopf",""),("all","Weiß nicht, ich will alles","")]),
-     ("goal","Hast du ein Rennen im Blick?",[("soon","Ja, in den nächsten 12 Wochen",""),("later","Ja, aber später",""),("no","Noch nicht",""),("ffg","Form Factory Games reizt mich","23. 1. 2027 · Vinohradská")]),
+     ("goal","Hast du ein Rennen im Blick?",[("soon","Ja, in den nächsten 12 Wochen",""),("later","Ja, aber später",""),("no","Noch nicht",""),("ffg","Form Factory Hybrid Games reizt mich","Prag 23.1. · Brno 24.1.")]),
      ("member","Bist du Form Factory Mitglied?",[("yes","Ja",""),("no","Nein","")])],
   r_eyebrow="Dein Club", slots_h="Nächste Kurse", slots_none="Zu dieser Zeit gibt es gerade keinen Kurs. Die nächsten Termine:", slots_empty="Der Kursplan für diese Tage ist noch nicht online. Schau in den Kalender des Clubs.",
   book="Buchen", fmt_h="Worauf du dich konzentrierst",
@@ -118,7 +118,7 @@ F = {
   t_member=("Noch kein Mitglied?","Dein erster Besuch bei Form Factory."),
   t_rp=("12 Weeks Race Prep","Rennen in weniger als 12 Wochen? Bereite dich systematisch vor."),
   t_sim=None,
-  t_ffg=("Form Factory Games","23. 1. 2027 · Einzelrennen bei Form Factory Vinohradská."),
+  t_ffg=("Form Factory Hybrid Games","Prag 23.1. (Vinohradská) und Brno 24.1.2027 (Campus) · Einzelwettkampf."),
   days=["Mo","Di","Mi","Do","Fr","Sa","So"], today="Heute", tomorrow="Morgen",
  ),
  "pl": dict(
@@ -129,7 +129,7 @@ F = {
      ("time","Kiedy pasuje Ci najbardziej?",[("am","Rano","przed 9:00"),("day","W ciągu dnia","9:00–16:00"),("pm","Wieczorem","od 16:00"),("any","Wszystko jedno","")]),
      ("exp","Jakie masz doświadczenie?",[("zero","Zaczynam od zera",""),("fit","Trenuję, ale nie HYROX",""),("htc","Znam zajęcia HYROX",""),("race","Startuję w zawodach","")]),
      ("gap","Czego brakuje Ci najbardziej?",[("run","Wytrzymałości i biegu",""),("str","Siły",""),("tech","Techniki na stacjach",""),("pace","Tempa startowego i głowy",""),("all","Nie wiem, chcę wszystkiego","")]),
-     ("goal","Celujesz w zawody?",[("soon","Tak, w ciągu 12 tygodni",""),("later","Tak, ale później",""),("no","Jeszcze nie",""),("ffg","Kuszą mnie Form Factory Games","23.01.2027 · Vinohradská")]),
+     ("goal","Celujesz w zawody?",[("soon","Tak, w ciągu 12 tygodni",""),("later","Tak, ale później",""),("no","Jeszcze nie",""),("ffg","Kuszą mnie Form Factory Hybrid Games","Praga 23.1. · Brno 24.1.")]),
      ("member","Jesteś członkiem Form Factory?",[("yes","Tak",""),("no","Nie","")])],
   r_eyebrow="Twój klub", slots_h="Najbliższe zajęcia", slots_none="O tej porze nie mamy teraz zajęć. Najbliższe terminy:", slots_empty="Grafik na te dni jeszcze nie jest gotowy. Zajrzyj do kalendarza klubu.",
   book="Zapisz się", fmt_h="Na czym się skupić",
@@ -139,13 +139,13 @@ F = {
   t_member=("Nie jesteś jeszcze członkiem?","Pierwsza wizyta w Form Factory."),
   t_rp=("12 Weeks Race Prep","Zawody za mniej niż 12 tygodni? Przygotuj się systematycznie."),
   t_sim=None,
-  t_ffg=("Form Factory Games","23.01.2027 · zawody indywidualne w Form Factory Vinohradská."),
+  t_ffg=("Form Factory Hybrid Games","Praga 23.1. (Vinohradská) i Brno 24.1.2027 (Campus) · zawody indywidualne."),
   days=["Pn","Wt","Śr","Cz","Pt","So","Nd"], today="Dziś", tomorrow="Jutro",
  ),
 }
 
 FFG = {"cs": "https://formfactorygames.cz/", "en": "https://formfactorygames.cz/en/",
-       "de": "https://formfactorygames.cz/de/", "pl": "https://formfactorygames.cz/pl/"}
+       "de": "https://formfactorygames.cz/en/", "pl": "https://formfactorygames.cz/en/"}
 RP = {"cs": "/12-weeks-race-prep/", "en": "/en/12-weeks-race-prep/", "de": "/de/12-weeks-race-prep/", "pl": "/pl/12-weeks-race-prep/"}
 
 

@@ -194,7 +194,7 @@ T["cs"] = dict(
   cta_eyebrow="První lekce",
   cta_lead="Vezmi si tenisky, ručník a pití. Přijď pár minut dřív. Zbytek uděláme spolu.",
   cta_b1="Rezervovat lekci →", cta_b2="První vstup do Form Factory",
-  lada_link='Osobní trénink, výživa a masáže · ladislavsuchanek.cz →', ria_link='Mentální koučink · riahrusovska.cz →', co_more='HYROX tréninkový plán online od STR2G →', ffg_b='Form Factory Games · 23. 1. 2027', ffg_t='Vyzkoušej si závodní den naostro. Individuální závod ve Form Factory Vinohradská: tři workouty, čtyři kategorie, 100 atletů.', ffg_link='Více o závodě →',
+  lada_link='Osobní trénink, výživa a masáže · ladislavsuchanek.cz →', ria_link='Mentální koučink · riahrusovska.cz →', co_more='HYROX tréninkový plán online od STR2G →', ffg_b='Form Factory Hybrid Games · Praha 23. 1. · Brno 24. 1. 2027', ffg_t='Vyzkoušej si závodní den naostro. Praha VOL 2 ve Form Factory Vinohradská: tři workouty a finále pro nejlepší čtyři. Brno VOL 1 ve Form Factory Campus: pět stanovišť po čtyřech minutách.', ffg_link='Více o závodě →',
 )
 
 T["en"] = dict(
@@ -273,7 +273,7 @@ T["en"] = dict(
   cta_eyebrow="First class",
   cta_lead="Bring trainers, a towel and a drink. Come a few minutes early. We'll do the rest together.",
   cta_b1="Book a class →", cta_b2="First visit to Form Factory",
-  lada_link='Personal training, nutrition &amp; massage · ladislavsuchanek.cz →', ria_link='Mental coaching · riahrusovska.cz →', co_more='Online HYROX training plan by STR2G →', ffg_b='Form Factory Games · 23 Jan 2027', ffg_t='Try race day for real. An individual competition at Form Factory Vinohradská: three workouts, four divisions, 100 athletes.', ffg_link='About the race →',
+  lada_link='Personal training, nutrition &amp; massage · ladislavsuchanek.cz →', ria_link='Mental coaching · riahrusovska.cz →', co_more='Online HYROX training plan by STR2G →', ffg_b='Form Factory Hybrid Games · Prague 23 Jan · Brno 24 Jan 2027', ffg_t='Try race day for real. Prague VOL 2 at Form Factory Vinohradská: three workouts and a final for the top four. Brno VOL 1 at Form Factory Campus: five stations, four minutes each.', ffg_link='About the race →',
 )
 
 T["de"] = dict(
@@ -352,7 +352,7 @@ T["de"] = dict(
   cta_eyebrow="Erster Kurs",
   cta_lead="Bring Schuhe, Handtuch und etwas zu trinken mit. Komm ein paar Minuten früher. Den Rest machen wir zusammen.",
   cta_b1="Kurs buchen →", cta_b2="Erster Besuch bei Form Factory",
-  lada_link='Personal Training, Ernährung &amp; Massage · ladislavsuchanek.cz →', ria_link='Mentalcoaching · riahrusovska.cz →', co_more='HYROX Trainingsplan online von STR2G →', ffg_b='Form Factory Games · 23.1.2027', ffg_t='Erlebe den Wettkampftag live. Einzelwettkampf bei Form Factory Vinohradská: drei Workouts, vier Kategorien, 100 Athleten.', ffg_link='Mehr zum Wettkampf →',
+  lada_link='Personal Training, Ernährung &amp; Massage · ladislavsuchanek.cz →', ria_link='Mentalcoaching · riahrusovska.cz →', co_more='HYROX Trainingsplan online von STR2G →', ffg_b='Form Factory Hybrid Games · Prag 23.1. · Brno 24.1.2027', ffg_t='Erlebe den Wettkampftag live. Prag VOL 2 bei Form Factory Vinohradská: drei Workouts und ein Finale für die besten vier. Brno VOL 1 bei Form Factory Campus: fünf Stationen à vier Minuten.', ffg_link='Mehr zum Wettkampf →',
 )
 
 T["pl"] = dict(
@@ -431,7 +431,7 @@ T["pl"] = dict(
   cta_eyebrow="Pierwsze zajęcia",
   cta_lead="Weź buty, ręcznik i coś do picia. Przyjdź kilka minut wcześniej. Resztę zrobimy razem.",
   cta_b1="Zapisz się na zajęcia →", cta_b2="Pierwsza wizyta w Form Factory",
-  lada_link='Trening personalny, dieta i masaże · ladislavsuchanek.cz →', ria_link='Coaching mentalny · riahrusovska.cz →', co_more='Plan treningowy HYROX online od STR2G →', ffg_b='Form Factory Games · 23.1.2027', ffg_t='Sprawdź dzień zawodów na serio. Zawody indywidualne w Form Factory Vinohradská: trzy workouty, cztery kategorie, 100 zawodników.', ffg_link='Więcej o zawodach →',
+  lada_link='Trening personalny, dieta i masaże · ladislavsuchanek.cz →', ria_link='Coaching mentalny · riahrusovska.cz →', co_more='Plan treningowy HYROX online od STR2G →', ffg_b='Form Factory Hybrid Games · Praga 23.1. · Brno 24.1.2027', ffg_t='Sprawdź dzień zawodów na serio. Praga VOL 2 w Form Factory Vinohradská: trzy workouty i finał dla najlepszej czwórki. Brno VOL 1 w Form Factory Campus: pięć stacji po cztery minuty.', ffg_link='Więcej o zawodach →',
 )
 
 FF_HYROX = {"cs": "https://www.formfactory.cz/hyrox/", "en": "https://www.formfactory.cz/en/hyrox/",
@@ -905,7 +905,8 @@ def timetable_html(keys, loc):
     tt = _tt_load()
     if not tt:
         return ""
-    d0, d1 = _dt.date.fromisoformat(tt["from"]), _dt.date.fromisoformat(tt["to"])
+    d0 = _dt.date.fromisoformat(tt["from"])
+    d1 = min(_dt.date.fromisoformat(tt["to"]), d0 + _dt.timedelta(days=6))
     days = [d0 + _dt.timedelta(days=i) for i in range((d1 - d0).days + 1)]
     upd = _dt.date.fromisoformat(tt["updated"])
     blocks = []
@@ -913,8 +914,18 @@ def timetable_html(keys, loc):
         club = next(x for x in CLUBS if x[0] == key)
         cal = club[7]
         rows = tt["clubs"].get(key, [])
+        cdays, note = days, ""
+        if not any(r["date"] <= d1.isoformat() for r in rows):
+            # v tomhle týdnu klub HYROX lekce nemá (svátky) – ukaž nejbližší týden s lekcemi
+            nxt = sorted(r["date"] for r in rows if r["date"] > d1.isoformat())
+            if nxt:
+                n0 = _dt.date.fromisoformat(nxt[0])
+                cdays = [n0 + _dt.timedelta(days=i) for i in range(7)]
+                note = f'<p class="tt-note">Tento týden tu HYROX lekce nejsou. Nejbližší lekce od {n0.day}. {n0.month}.:</p>'
+            else:
+                note = f'<p class="tt-note">Na nejbližší dny tu HYROX lekce nejsou vypsané (třeba přes svátky). Jakmile je klub vypíše, objeví se tady. Aktuální stav je vždycky v <a href="{cal}" target="_blank" rel="noopener">rozvrhu klubu</a>.</p>'
         cols = []
-        for d in days:
+        for d in cdays:
             ds = d.isoformat()
             slots = "".join(
                 f'<a class="tt-slot{" tt-ev" if "experience" in r["name"].lower() else ""}" href="{cal}?day={d.strftime("%d.%m.%Y")}&amp;view=DayByHour" target="_blank" rel="noopener">{r["start"]}–{r["end"]}'
@@ -923,7 +934,7 @@ def timetable_html(keys, loc):
             cols.append(f'<div class="tt-day"><b>{TT_DAYS[d.weekday()]} {d.day}. {d.month}.</b>{slots or "<span class=\"tt-none\">–</span>"}</div>')
         blocks.append(f'''<div class="tt-club">
         <h3>Form Factory {club[1]}</h3>
-        <div class="tt-grid">{"".join(cols)}</div>
+        {note}{"" if (note and not rows) else f'<div class="tt-grid">{"".join(cols)}</div>'}
       </div>''')
     return f'''
   <section class="tt" id="rozvrh">
