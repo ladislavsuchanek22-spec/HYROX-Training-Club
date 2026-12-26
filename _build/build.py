@@ -120,7 +120,7 @@ T = {}
 
 T["cs"] = dict(
   h1_sub="Skupinové HYROX tréninky v Praze, Brně a Ostravě",
-  title="HYROX trénink Praha, Brno, Ostrava | Oficiální HYROX Training Club",
+  title="HYROX Training Club – oficiální HYROX lekce Praha, Brno, Ostrava",
   meta_desc="Oficiální HYROX Training Club ve Form Factory: skupinové HYROX lekce v Praze, Brně a Ostravě podle HYROX365. Pro začátečníky i závodníky, rezervace online.",
   og_locale="cs_CZ",
   og_desc="Trénink podle oficiálního programu HYROX365. Praha, Brno, Ostrava.",
