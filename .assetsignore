@@ -1,0 +1,14 @@
+.git
+.github
+_build
+netlify
+worker
+node_modules
+portal-files
+netlify.toml
+wrangler.jsonc
+package.json
+package-lock.json
+README.md
+.gitignore
+.assetsignore

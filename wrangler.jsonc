@@ -1,0 +1,15 @@
+{
+  // HYROX Training Club: statický web na Cloudflare Workers. Nasazuje GitHub Action .github/workflows/deploy.yml
+  "name": "hyroxtrainingclub",
+  "main": "worker/index.js",
+  "compatibility_date": "2026-12-17",
+  "assets": {
+    "directory": ".",
+    "binding": "ASSETS",
+    "run_worker_first": true,
+    "not_found_handling": "none",
+    "html_handling": "auto-trailing-slash"
+  },
+  "workers_dev": true,
+  "preview_urls": true
+}

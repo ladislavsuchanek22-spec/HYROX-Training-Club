@@ -1,0 +1,25 @@
+# Nasadí web na Cloudflare Workers po každém pushi do main a po denní aktualizaci rozvrhu.
+# Potřebuje v GitHubu secret CLOUDFLARE_API_TOKEN (práva Workers Scripts Write na účtu).
+name: Nasazení Cloudflare
+on:
+  push:
+    branches: [main]
+  workflow_run:
+    workflows: [Rozvrh]
+    types: [completed]
+  workflow_dispatch:
+concurrency:
+  group: deploy-cloudflare
+  cancel-in-progress: true
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: cloudflare/wrangler-action@v3
+        with:
+          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          accountId: 1c0632ef27614605424a7be396ddbfd9
+          command: deploy

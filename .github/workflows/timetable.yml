@@ -1,5 +1,5 @@
 # Každý den stáhne rozvrh HYROX lekcí z rezervačního systému Form Factory,
-# přegeneruje web a pushne změny (Netlify pak nasadí). Ručně: Actions → Rozvrh → Run workflow.
+# přegeneruje web a pushne změny (web se pak nasadí na Cloudflare i Netlify). Ručně: Actions → Rozvrh → Run workflow.
 name: Rozvrh
 on:
   schedule:
