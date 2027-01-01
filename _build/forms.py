@@ -1,4 +1,4 @@
-"""Formuláře HYROX Training Club. Odesílají se na /api/sber (Worker) do společné databáze sber-webu na Cloudflare.
+"""Formuláře HYROX Training Club. Odesílají se na /api/sber (Worker) do společné databáze všech webů prihlasky-vsechny-weby na Cloudflare.
 
 first_lesson(lang, clubs_default=None) – zájem o první lekci (hlavní stránka ve 4 jazycích, stránky měst)
 competitors()                          – přihláška na HYROX for Competitors (česky, stránka /hyrox-for-competitors/)
@@ -78,7 +78,7 @@ JS = """<script>
       var d=f.dataset;
       var fd=new FormData(f);
       if(!fd.get('jmeno')||!/^[^\\s@]+@[^\\s@]+\\.[^\\s@]{2,}$/.test(fd.get('email')||'')||!fd.get('souhlas')){msg.className='msg err';msg.textContent=d.invalid;return;}
-      fd.set('stranka',location.pathname);
+      fd.set('stranka',location.pathname);fd.set('odkud',location.href);
       btn.disabled=true;var label=btn.textContent;btn.textContent=d.sending;msg.textContent='';
       fetch('/api/sber',{method:'POST',body:fd}).then(function(r){return r.json().then(function(j){if(!r.ok||!j.ok)throw new Error(j.error||r.status);});})
       .then(function(){f.classList.add('done');msg.className='msg ok';msg.textContent=d.ok;

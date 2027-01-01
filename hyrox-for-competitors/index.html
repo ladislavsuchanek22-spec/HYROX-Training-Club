@@ -549,7 +549,7 @@ footer a{color:var(--fg)}
     </div>
   </section>
 
-  <!-- PŘIHLÁŠKA (ukládá se do sber-webu na Cloudflare) -->
+  <!-- PŘIHLÁŠKA (ukládá se do společné databáze všech webů na Cloudflare) -->
   <section class="lead-sec" id="prihlaska">
     <div class="wrap">
       <div>
@@ -630,7 +630,7 @@ footer a{color:var(--fg)}
       var d=f.dataset;
       var fd=new FormData(f);
       if(!fd.get('jmeno')||!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(fd.get('email')||'')||!fd.get('souhlas')){msg.className='msg err';msg.textContent=d.invalid;return;}
-      fd.set('stranka',location.pathname);
+      fd.set('stranka',location.pathname);fd.set('odkud',location.href);
       btn.disabled=true;var label=btn.textContent;btn.textContent=d.sending;msg.textContent='';
       fetch('/api/sber',{method:'POST',body:fd}).then(function(r){return r.json().then(function(j){if(!r.ok||!j.ok)throw new Error(j.error||r.status);});})
       .then(function(){f.classList.add('done');msg.className='msg ok';msg.textContent=d.ok;

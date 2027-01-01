@@ -11,7 +11,7 @@
     "html_handling": "auto-trailing-slash"
   },
   // Společná databáze pro přihlášky a formuláře ze všech webů
-  "d1_databases": [{ "binding": "SBER", "database_name": "sber-webu", "database_id": "4d5e5c17-4141-4512-a541-31bda4b34a45" }],
+  "d1_databases": [{ "binding": "SBER", "database_name": "prihlasky-vsechny-weby", "database_id": "ce31bba5-0f5c-4677-bab1-51213857054f" }],
   "workers_dev": true,
   "preview_urls": true
 }
