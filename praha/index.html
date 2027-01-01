@@ -367,6 +367,25 @@ h1,h2,h3{font-weight:700;letter-spacing:0}
 .city-comp p{margin:0;color:var(--muted);max-width:640px}
 @media (max-width:900px){.comp .wrap{grid-template-columns:1fr}.comp-img{aspect-ratio:16/10}.comp-stats{grid-template-columns:1fr 1fr}}
 </style>
+<style>
+.lead-sec .wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:48px;align-items:start}
+.lead-sec h2{margin:10px 0 18px}
+.lead-form{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:clamp(20px,3vw,32px);display:grid;gap:14px}
+.lead-form .row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.lead-form label{display:grid;gap:6px;font:600 12px/1.2 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.lead-form input,.lead-form select,.lead-form textarea{width:100%;font:500 16px/1.4 var(--f-body);color:var(--fg);background:var(--bg);border:1px solid var(--line);border-radius:var(--radius);padding:12px 14px;text-transform:none;letter-spacing:0}
+.lead-form textarea{min-height:96px;resize:vertical}
+.lead-form input:focus,.lead-form select:focus,.lead-form textarea:focus{outline:2px solid var(--yellow);outline-offset:1px;border-color:transparent}
+.lead-form .consent{display:flex;gap:10px;align-items:flex-start;font:400 13px/1.45 var(--f-body);letter-spacing:0;text-transform:none;color:var(--muted)}
+.lead-form .consent input{width:18px;height:18px;flex:none;margin-top:2px;accent-color:var(--yellow)}
+.lead-form .hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.lead-form button{justify-self:start}
+.lead-form .msg{font-size:15px;min-height:1.2em}
+.lead-form .msg.ok{color:var(--yellow);font-weight:600}
+.lead-form .msg.err{color:#ff8a9d}
+.lead-form.done .field{display:none}
+@media (max-width:860px){.lead-sec .wrap{grid-template-columns:1fr;gap:28px}.lead-form .row{grid-template-columns:1fr}}
+</style>
 <style>body{margin:0}[hidden]{display:none!important}.hero h1{font-size:clamp(48px,9vw,120px)}</style>
 </head>
 <body>
@@ -420,6 +439,34 @@ h1,h2,h3{font-weight:700;letter-spacing:0}
         <div class="tt-grid"><div class="tt-day"><b>Pá 1. 1.</b><span class="tt-none">–</span></div><div class="tt-day"><b>So 2. 1.</b><a class="tt-slot" href="https://vinohradska.formfactory.cz/calendar?day=02.01.2027&amp;view=DayByHour" target="_blank" rel="noopener">09:30–10:30</a></div><div class="tt-day"><b>Ne 3. 1.</b><span class="tt-none">–</span></div><div class="tt-day"><b>Po 4. 1.</b><a class="tt-slot" href="https://vinohradska.formfactory.cz/calendar?day=04.01.2027&amp;view=DayByHour" target="_blank" rel="noopener">07:00–08:00</a><a class="tt-slot" href="https://vinohradska.formfactory.cz/calendar?day=04.01.2027&amp;view=DayByHour" target="_blank" rel="noopener">11:00–12:00</a><a class="tt-slot" href="https://vinohradska.formfactory.cz/calendar?day=04.01.2027&amp;view=DayByHour" target="_blank" rel="noopener">16:30–17:30</a></div><div class="tt-day"><b>Út 5. 1.</b><a class="tt-slot" href="https://vinohradska.formfactory.cz/calendar?day=05.01.2027&amp;view=DayByHour" target="_blank" rel="noopener">07:00–08:00</a><a class="tt-slot" href="https://vinohradska.formfactory.cz/calendar?day=05.01.2027&amp;view=DayByHour" target="_blank" rel="noopener">11:30–12:30</a><a class="tt-slot" href="https://vinohradska.formfactory.cz/calendar?day=05.01.2027&amp;view=DayByHour" target="_blank" rel="noopener">18:00–19:00</a></div><div class="tt-day"><b>St 6. 1.</b><a class="tt-slot" href="https://vinohradska.formfactory.cz/calendar?day=06.01.2027&amp;view=DayByHour" target="_blank" rel="noopener">18:00–19:00</a><a class="tt-slot" href="https://vinohradska.formfactory.cz/calendar?day=06.01.2027&amp;view=DayByHour" target="_blank" rel="noopener">19:00–20:15<small>for Competitors</small></a></div><div class="tt-day"><b>Čt 7. 1.</b><a class="tt-slot" href="https://vinohradska.formfactory.cz/calendar?day=07.01.2027&amp;view=DayByHour" target="_blank" rel="noopener">07:00–08:00</a><a class="tt-slot" href="https://vinohradska.formfactory.cz/calendar?day=07.01.2027&amp;view=DayByHour" target="_blank" rel="noopener">12:00–13:00</a><a class="tt-slot" href="https://vinohradska.formfactory.cz/calendar?day=07.01.2027&amp;view=DayByHour" target="_blank" rel="noopener">17:00–18:00</a></div></div>
       </div>
       <div class="city-comp"><div><h3>Pro závodníky: HYROX for Competitors</h3><p>75 minut, max. 16 lidí, workout podle tvého závodního tempa. Dvakrát týdně, jednou na Vinohradské a jednou Na Knížecí. 299 Kč za lekci + vstup do klubu.</p></div><a class="btn btn-red" href="/hyrox-for-competitors/">Vše o lekci →</a></div>
+    </div>
+  </section>
+
+
+  <section class="lead-sec" id="prvni-lekce">
+    <div class="wrap">
+      <div>
+        <p class="eyebrow">Zájem o první lekci</p>
+        <h2>Chceš to zkusit? Napiš nám.</h2>
+        <p class="lead">Nevíš, na kterou lekci jít nebo jak začít? Vyplň pár řádků a ozveme se ti s doporučením lekce a klubu.</p>
+      </div>
+      <form class="lead-form" novalidate data-ok="Díky! Máme to. Ozveme se ti co nejdřív, většinou do 2 pracovních dnů." data-err="Odeslání se nepovedlo. Zkus to prosím znovu, nebo napiš na info@hyrox-czech.cz." data-invalid="Vyplň prosím jméno, platný e-mail a souhlas." data-sending="Odesílám…">
+        <input type="hidden" name="formular" value="prvni-lekce"><input type="hidden" name="jazyk" value="cs">
+        <label class="hp" aria-hidden="true">Web<input name="firma_web" tabindex="-1" autocomplete="off"></label>
+        <div class="row field">
+          <label>Jméno a příjmení<input name="jmeno" autocomplete="name" required maxlength="120"></label>
+          <label>E-mail<input name="email" type="email" autocomplete="email" required maxlength="200"></label>
+        </div>
+        <div class="row field">
+          <label>Telefon (nepovinné)<input name="telefon" type="tel" autocomplete="tel" maxlength="40"></label>
+          <label>Klub<select name="klub"><option value="">Vyber…</option><option value="prague5" selected>Praha · Na Knížecí</option><option value="prague3">Praha · Vinohradská</option><option value="brno">Brno · Campus</option><option value="ostrava">Ostrava · Hrabová</option></select></label>
+        </div>
+        <label class="field">Tvoje zkušenost<select name="zkusenost"><option value="">Vyber…</option><option value="zero">Začínám od nuly</option><option value="fit">Trénuju, ale HYROX ne</option><option value="htc">HYROX lekce znám</option><option value="race">Závodím</option></select></label>
+        <label class="field">Zpráva (nepovinné)<textarea name="zprava" maxlength="1000" placeholder="Na co se chceš zeptat? Kdy ti lekce vyhovují?"></textarea></label>
+        <label class="consent field"><input type="checkbox" name="souhlas" value="1" required><span>Souhlasím se zpracováním osobních údajů, abyste se mi mohli ozvat. Správce: Ladislav Suchánek, info@hyrox-czech.cz. Údaje nepředáváme dál a na požádání je smažeme.</span></label>
+        <button class="btn btn-red field" type="submit">Odeslat</button>
+        <p class="msg" role="status" aria-live="polite"></p>
+      </form>
     </div>
   </section>
 
@@ -533,5 +580,24 @@ h1,h2,h3{font-weight:700;letter-spacing:0}
     <span><a href="/ohodnot-coache/">Ohodnoť trenéra</a> · <a href="https://www.formfactory.cz/hyrox/" target="_blank" rel="noopener">formfactory.cz/hyrox</a> · <a href="https://www.instagram.com/hyroxprague/" target="_blank" rel="noopener">@hyroxprague</a> · <a href="#" onclick="window.cookieSettings&&cookieSettings();return false">Cookies</a></span>
   </div>
 </footer>
+<script>
+(function(){
+  document.querySelectorAll('form.lead-form').forEach(function(f){
+    var msg=f.querySelector('.msg'), btn=f.querySelector('button[type=submit]');
+    f.addEventListener('submit',function(e){
+      e.preventDefault();
+      var d=f.dataset;
+      var fd=new FormData(f);
+      if(!fd.get('jmeno')||!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(fd.get('email')||'')||!fd.get('souhlas')){msg.className='msg err';msg.textContent=d.invalid;return;}
+      fd.set('stranka',location.pathname);
+      btn.disabled=true;var label=btn.textContent;btn.textContent=d.sending;msg.textContent='';
+      fetch('/api/sber',{method:'POST',body:fd}).then(function(r){return r.json().then(function(j){if(!r.ok||!j.ok)throw new Error(j.error||r.status);});})
+      .then(function(){f.classList.add('done');msg.className='msg ok';msg.textContent=d.ok;
+        try{window.gtag&&gtag('event','generate_lead',{form_name:fd.get('formular')});}catch(_){}})
+      .catch(function(){msg.className='msg err';msg.textContent=d.err;btn.disabled=false;btn.textContent=label;});
+    });
+  });
+})();
+</script>
 </body>
 </html>

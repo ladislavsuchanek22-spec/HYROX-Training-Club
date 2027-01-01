@@ -5,6 +5,13 @@
 [functions]
   included_files = ["portal-files/**"]
 
+# Přihlášky a formuláře se ukládají na Cloudflare (společná databáze sber-webu)
+[[redirects]]
+  from = "/api/sber"
+  to = "https://hyroxtrainingclub.noisy-water-4a96.workers.dev/api/sber"
+  status = 200
+  force = true
+
 [[redirects]]
   from = "/portal-files/*"
   to = "/404"

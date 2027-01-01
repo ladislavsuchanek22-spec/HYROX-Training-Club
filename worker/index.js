@@ -1,6 +1,8 @@
 // HYROX Training Club na Cloudflare Workers (statické soubory + pár pravidel z netlify.toml).
 // Portál 12 Weeks (přihlášení Netlify Identity + PDF přes /api/portal-files) zatím běží na Netlify,
 // Worker na něj tyto adresy přeposílá, takže pro návštěvníka je vše na hyroxtrainingclub.cz.
+import { handleSber } from "./sber.js";
+
 const NETLIFY = "https://main--hyrox-training-club.netlify.app";
 const CANON = "hyroxtrainingclub.cz";
 
@@ -36,6 +38,9 @@ export default {
 
     // PDF a zdrojáky nikdy napřímo
     if (/^\/(portal-files|netlify|_build|worker)(\/|$)/.test(url.pathname)) return notFound(env, req);
+
+    // Přihlášky a formuláře -> společná databáze sber-webu
+    if (url.pathname === "/api/sber") return handleSber(req, env, "hyroxtrainingclub.cz", ["prvni-lekce", "competitors"]);
 
     // Portál: přihlášení a PDF obsluhuje Netlify
     if (url.pathname.startsWith("/.netlify/") || url.pathname.startsWith("/api/portal-files")) {

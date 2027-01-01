@@ -242,6 +242,25 @@ footer a{color:var(--fg)}
 .net i{font-style:normal;color:var(--muted)}
 .net a:hover b{color:var(--red-hi)}
 </style>
+<style>
+.lead-sec .wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:48px;align-items:start}
+.lead-sec h2{margin:10px 0 18px}
+.lead-form{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:clamp(20px,3vw,32px);display:grid;gap:14px}
+.lead-form .row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.lead-form label{display:grid;gap:6px;font:600 12px/1.2 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.lead-form input,.lead-form select,.lead-form textarea{width:100%;font:500 16px/1.4 var(--f-body);color:var(--fg);background:var(--bg);border:1px solid var(--line);border-radius:var(--radius);padding:12px 14px;text-transform:none;letter-spacing:0}
+.lead-form textarea{min-height:96px;resize:vertical}
+.lead-form input:focus,.lead-form select:focus,.lead-form textarea:focus{outline:2px solid var(--yellow);outline-offset:1px;border-color:transparent}
+.lead-form .consent{display:flex;gap:10px;align-items:flex-start;font:400 13px/1.45 var(--f-body);letter-spacing:0;text-transform:none;color:var(--muted)}
+.lead-form .consent input{width:18px;height:18px;flex:none;margin-top:2px;accent-color:var(--yellow)}
+.lead-form .hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.lead-form button{justify-self:start}
+.lead-form .msg{font-size:15px;min-height:1.2em}
+.lead-form .msg.ok{color:var(--yellow);font-weight:600}
+.lead-form .msg.err{color:#ff8a9d}
+.lead-form.done .field{display:none}
+@media (max-width:860px){.lead-sec .wrap{grid-template-columns:1fr;gap:28px}.lead-form .row{grid-template-columns:1fr}}
+</style>
 </head>
 <body>
 
@@ -530,6 +549,38 @@ footer a{color:var(--fg)}
     </div>
   </section>
 
+  <!-- PŘIHLÁŠKA (ukládá se do sber-webu na Cloudflare) -->
+  <section class="lead-sec" id="prihlaska">
+    <div class="wrap">
+      <div>
+        <p class="eyebrow">Přihláška</p>
+        <h2>Chceš do HYROX for Competitors?</h2>
+        <p class="lead">Lekce má 16 míst. Vyplň přihlášku a ozveme se ti s termíny a dalším postupem. Rezervace konkrétní lekce pak probíhá v aplikaci Moje Form Factory.</p>
+      </div>
+      <form class="lead-form" novalidate data-ok="Díky! Přihlášku máme. Ozveme se ti s termíny a dalším postupem, většinou do 2 pracovních dnů." data-err="Odeslání se nepovedlo. Zkus to prosím znovu, nebo napiš na info@hyrox-czech.cz." data-invalid="Vyplň prosím jméno, platný e-mail a souhlas." data-sending="Odesílám…">
+        <input type="hidden" name="formular" value="competitors"><input type="hidden" name="jazyk" value="cs">
+        <label class="hp" aria-hidden="true">Web<input name="firma_web" tabindex="-1" autocomplete="off"></label>
+        <div class="row field">
+          <label>Jméno a příjmení<input name="jmeno" autocomplete="name" required maxlength="120"></label>
+          <label>E-mail<input name="email" type="email" autocomplete="email" required maxlength="200"></label>
+        </div>
+        <div class="row field">
+          <label>Telefon (nepovinné)<input name="telefon" type="tel" autocomplete="tel" maxlength="40"></label>
+          <label>Kde chceš trénovat<select name="klub"><option value="">Vyber…</option><option value="obe">Obě lekce (doporučeno)</option><option value="prague3">Vinohradská</option><option value="prague5">Na Knížecí</option></select></label>
+        </div>
+        <div class="row field">
+          <label>Kolik HYROX závodů máš za sebou<select name="zavody"><option value="">Vyber…</option><option value="0">Zatím žádný, chystám se na první</option><option value="1">1</option><option value="2-3">2–3</option><option value="4+">4 a víc</option></select></label>
+          <label>Nejlepší čas a kategorie (nepovinné)<input name="nejlepsi_cas" maxlength="60" placeholder="např. 1:18:30 Open"></label>
+        </div>
+        <label class="field">Na jaký závod se chystáš<input name="cilovy_zavod" maxlength="120" placeholder="např. HYROX Vídeň, březen 2027"></label>
+        <label class="field">Zpráva (nepovinné)<textarea name="zprava" maxlength="1000" placeholder="Co ti v závodě chybí nejvíc? Cokoli, co bychom měli vědět."></textarea></label>
+        <label class="consent field"><input type="checkbox" name="souhlas" value="1" required><span>Souhlasím se zpracováním osobních údajů, abyste se mi mohli ozvat. Správce: Ladislav Suchánek, info@hyrox-czech.cz. Údaje nepředáváme dál a na požádání je smažeme.</span></label>
+        <button class="btn btn-red field" type="submit">Odeslat</button>
+        <p class="msg" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+
   <!-- FAQ -->
   <section style="padding-top:0">
     <div class="wrap">
@@ -570,5 +621,24 @@ footer a{color:var(--fg)}
   </div>
 </footer>
 
+<script>
+(function(){
+  document.querySelectorAll('form.lead-form').forEach(function(f){
+    var msg=f.querySelector('.msg'), btn=f.querySelector('button[type=submit]');
+    f.addEventListener('submit',function(e){
+      e.preventDefault();
+      var d=f.dataset;
+      var fd=new FormData(f);
+      if(!fd.get('jmeno')||!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(fd.get('email')||'')||!fd.get('souhlas')){msg.className='msg err';msg.textContent=d.invalid;return;}
+      fd.set('stranka',location.pathname);
+      btn.disabled=true;var label=btn.textContent;btn.textContent=d.sending;msg.textContent='';
+      fetch('/api/sber',{method:'POST',body:fd}).then(function(r){return r.json().then(function(j){if(!r.ok||!j.ok)throw new Error(j.error||r.status);});})
+      .then(function(){f.classList.add('done');msg.className='msg ok';msg.textContent=d.ok;
+        try{window.gtag&&gtag('event','generate_lead',{form_name:fd.get('formular')});}catch(_){}})
+      .catch(function(){msg.className='msg err';msg.textContent=d.err;btn.disabled=false;btn.textContent=label;});
+    });
+  });
+})();
+</script>
 </body>
 </html>

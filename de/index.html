@@ -553,6 +553,25 @@ h1,h2,h3{font-weight:700;letter-spacing:0}
 .city-comp p{margin:0;color:var(--muted);max-width:640px}
 @media (max-width:900px){.comp .wrap{grid-template-columns:1fr}.comp-img{aspect-ratio:16/10}.comp-stats{grid-template-columns:1fr 1fr}}
 </style>
+<style>
+.lead-sec .wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:48px;align-items:start}
+.lead-sec h2{margin:10px 0 18px}
+.lead-form{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:clamp(20px,3vw,32px);display:grid;gap:14px}
+.lead-form .row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.lead-form label{display:grid;gap:6px;font:600 12px/1.2 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.lead-form input,.lead-form select,.lead-form textarea{width:100%;font:500 16px/1.4 var(--f-body);color:var(--fg);background:var(--bg);border:1px solid var(--line);border-radius:var(--radius);padding:12px 14px;text-transform:none;letter-spacing:0}
+.lead-form textarea{min-height:96px;resize:vertical}
+.lead-form input:focus,.lead-form select:focus,.lead-form textarea:focus{outline:2px solid var(--yellow);outline-offset:1px;border-color:transparent}
+.lead-form .consent{display:flex;gap:10px;align-items:flex-start;font:400 13px/1.45 var(--f-body);letter-spacing:0;text-transform:none;color:var(--muted)}
+.lead-form .consent input{width:18px;height:18px;flex:none;margin-top:2px;accent-color:var(--yellow)}
+.lead-form .hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.lead-form button{justify-self:start}
+.lead-form .msg{font-size:15px;min-height:1.2em}
+.lead-form .msg.ok{color:var(--yellow);font-weight:600}
+.lead-form .msg.err{color:#ff8a9d}
+.lead-form.done .field{display:none}
+@media (max-width:860px){.lead-sec .wrap{grid-template-columns:1fr;gap:28px}.lead-form .row{grid-template-columns:1fr}}
+</style>
 <style>body{margin:0}[hidden]{display:none!important}</style>
 <script>if(/(invite|recovery|confirmation|email_change)_token=/.test(location.hash))location.replace("/portal/"+location.hash)</script>
 <script type="application/ld+json">[{"@context": "https://schema.org", "@type": "EducationEvent", "name": "HYROX Level 1 – Základní workshop", "description": "Jednodenní praktický workshop pro trenéry a instruktory, kteří chtějí vést HYROX lekce se strukturou a energií. Reálný trénink, technika, programming a nakonec si sám odvedeš část lekce.", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "eventStatus": "https://schema.org/EventScheduled", "inLanguage": "cs", "maximumAttendeeCapacity": 20, "location": {"@type": "Place", "name": "Form Factory Na Knížecí", "address": {"@type": "PostalAddress", "streetAddress": "Ostrovského 464/6", "postalCode": "150 00", "addressLocality": "Praha 5", "addressCountry": "CZ"}}, "performer": [{"@type": "Person", "name": "Ria Suchánek Hrušovská"}], "organizer": {"@type": "Organization", "name": "FF Academy", "url": "https://www.ff-academy.cz/"}, "image": ["https://hyroxtrainingclub.cz/img/group.jpg"], "offers": {"@type": "Offer", "price": 4990, "priceCurrency": "CZK", "url": "https://ucet.ff-academy.cz/calendar?view=Preview&schiid=37799446", "availability": "https://schema.org/InStock", "validFrom": "2026-10-27T00:00:00+01:00"}, "url": "https://www.ff-academy.cz/workshop/hyrox-level-1-zakladni-workshop-praha-7/", "startDate": "2027-01-16T09:00:00+01:00", "endDate": "2027-01-16T17:00:00+01:00"}, {"@context": "https://schema.org", "@type": "EducationEvent", "name": "Připrav se na HYROX systematicky – 12týdenní příprava s Riou a Láďou", "description": "Tříměsíční program pod vedením Rii a Ládi. Každé pondělí plán na celý týden, individuální pace zóny ze vstupního testu, vedené lekce ve Form Factory a 3 společné workshopy.", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "eventStatus": "https://schema.org/EventScheduled", "inLanguage": "cs", "maximumAttendeeCapacity": 50, "location": {"@type": "Place", "name": "Form Factory Na Knížecí", "address": {"@type": "PostalAddress", "streetAddress": "Ostrovského 464/6", "postalCode": "150 00", "addressLocality": "Praha 5", "addressCountry": "CZ"}}, "performer": [{"@type": "Person", "name": "Ladislav Suchánek"}, {"@type": "Person", "name": "Ria Suchánek Hrušovská"}], "organizer": {"@type": "Organization", "name": "FF Academy", "url": "https://www.ff-academy.cz/"}, "image": ["https://hyroxtrainingclub.cz/img/coaches.jpg"], "offers": {"@type": "Offer", "price": 8990, "priceCurrency": "CZK", "url": "https://ucet.ff-academy.cz/calendar?view=Preview&schiid=37801412", "availability": "https://schema.org/InStock", "validFrom": "2026-10-27T00:00:00+01:00"}, "url": "https://www.ff-academy.cz/kurz/priprav-se-na-hyrox-systematicky/", "startDate": "2027-01-17", "endDate": "2027-04-11"}, {"@context": "https://schema.org", "@type": "EducationEvent", "name": "HYROX Technický workshop – Koučování všech 8 stanic", "description": "Naučíš se koučovat HYROX stanice tak, aby lidi na tvých lekcích makali technicky správně, i když už nemůžou. Každou stanici si vyzkoušíš na sobě a hned ji koučuješ na ostatních.", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "eventStatus": "https://schema.org/EventScheduled", "inLanguage": "cs", "maximumAttendeeCapacity": 20, "location": {"@type": "Place", "name": "Form Factory Na Knížecí", "address": {"@type": "PostalAddress", "streetAddress": "Ostrovského 464/6", "postalCode": "150 00", "addressLocality": "Praha 5", "addressCountry": "CZ"}}, "performer": [{"@type": "Person", "name": "Ria Suchánek Hrušovská"}], "organizer": {"@type": "Organization", "name": "FF Academy", "url": "https://www.ff-academy.cz/"}, "image": ["https://hyroxtrainingclub.cz/img/sled.jpg"], "offers": {"@type": "Offer", "price": 2990, "priceCurrency": "CZK", "url": "https://ucet.ff-academy.cz/calendar?view=Preview&schiid=37799450", "availability": "https://schema.org/InStock", "validFrom": "2026-10-27T00:00:00+01:00"}, "url": "https://www.ff-academy.cz/workshop/hyrox-level-1-zakladni-workshop-praha-6/", "startDate": "2027-01-30T11:00:00+01:00", "endDate": "2027-01-30T15:00:00+01:00"}, {"@context": "https://schema.org", "@type": "EducationEvent", "name": "HYROX Running Masterclass – Compromised Running pro závodníky", "description": "Co se děje s tělem po odchodu ze stanice, proč jsou nohy těžké a jak v únavě pořád běžet. Pacing, rozložení sil a regenerace pro závodníky všech úrovní.", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "eventStatus": "https://schema.org/EventScheduled", "inLanguage": "cs", "maximumAttendeeCapacity": 30, "location": {"@type": "Place", "name": "Form Factory Vinohradská", "address": {"@type": "PostalAddress", "streetAddress": "Vinohradská 190", "postalCode": "130 00", "addressLocality": "Praha 3", "addressCountry": "CZ"}}, "performer": [{"@type": "Person", "name": "Robert Kleiner"}], "organizer": {"@type": "Organization", "name": "FF Academy", "url": "https://www.ff-academy.cz/"}, "image": ["https://hyroxtrainingclub.cz/img/stations.jpg"], "offers": {"@type": "Offer", "price": 999, "priceCurrency": "CZK", "url": "https://ucet.ff-academy.cz/calendar?view=Preview&schiid=37810200", "availability": "https://schema.org/InStock", "validFrom": "2026-10-27T00:00:00+01:00"}, "url": "https://www.ff-academy.cz/hyrox/hyrox-running-masterclass-jak-zvladnout-compromised-running-a-podat-optimalni-bezecky-vykon-strategie-treninku-a-bezecke-pripravy-2/", "startDate": "2027-02-14T10:00:00+01:00", "endDate": "2027-02-14T12:00:00+01:00"}, {"@context": "https://schema.org", "@type": "EducationEvent", "name": "HYROX Running & Běžecká metodika – Od pocitu po laktát a watty", "description": "Jak připravit klienty na běh v HYROXu. Řízení tréninku od vnímané intenzity přes laktátovou diagnostiku po watty a běžeckou biomechaniku. Postupy, které použiješ hned.", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "eventStatus": "https://schema.org/EventScheduled", "inLanguage": "cs", "maximumAttendeeCapacity": 30, "location": {"@type": "Place", "name": "Form Factory Vinohradská", "address": {"@type": "PostalAddress", "streetAddress": "Vinohradská 190", "postalCode": "130 00", "addressLocality": "Praha 3", "addressCountry": "CZ"}}, "performer": [{"@type": "Person", "name": "Robert Kleiner"}, {"@type": "Person", "name": "Ria Suchánek Hrušovská"}], "organizer": {"@type": "Organization", "name": "FF Academy", "url": "https://www.ff-academy.cz/"}, "image": ["https://hyroxtrainingclub.cz/img/test.jpg"], "offers": {"@type": "Offer", "price": 999, "priceCurrency": "CZK", "url": "https://ucet.ff-academy.cz/calendar?view=Preview&schiid=37810201", "availability": "https://schema.org/InStock", "validFrom": "2026-10-27T00:00:00+01:00"}, "url": "https://www.ff-academy.cz/hyrox/hyrox-running-bezecka-metodika-trenink-bezecka-priprava-a-zavodni-strategie-od-subjektivniho-pocitu-po-laktat-a-watty-2/", "startDate": "2027-02-14T13:00:00+01:00", "endDate": "2027-02-14T15:00:00+01:00"}]</script>
@@ -1033,6 +1052,34 @@ h1,h2,h3{font-weight:700;letter-spacing:0}
 })();
 </script>
 
+
+  <section class="lead-sec" id="prvni-lekce">
+    <div class="wrap">
+      <div>
+        <p class="eyebrow">Erste Stunde</p>
+        <h2>Lust, es auszuprobieren? Schreib uns.</h2>
+        <p class="lead">Du weißt nicht, welcher Kurs passt oder wie du anfängst? Füll ein paar Zeilen aus und wir melden uns mit einer Empfehlung für Kurs und Club.</p>
+      </div>
+      <form class="lead-form" novalidate data-ok="Danke! Angekommen. Wir melden uns bald, meist innerhalb von 2 Werktagen." data-err="Senden fehlgeschlagen. Bitte versuch es noch einmal oder schreib an info@hyrox-czech.cz." data-invalid="Bitte Name, gültige E-Mail und Zustimmung ausfüllen." data-sending="Wird gesendet…">
+        <input type="hidden" name="formular" value="prvni-lekce"><input type="hidden" name="jazyk" value="de">
+        <label class="hp" aria-hidden="true">Web<input name="firma_web" tabindex="-1" autocomplete="off"></label>
+        <div class="row field">
+          <label>Vor- und Nachname<input name="jmeno" autocomplete="name" required maxlength="120"></label>
+          <label>E-Mail<input name="email" type="email" autocomplete="email" required maxlength="200"></label>
+        </div>
+        <div class="row field">
+          <label>Telefon (optional)<input name="telefon" type="tel" autocomplete="tel" maxlength="40"></label>
+          <label>Club<select name="klub"><option value="">Auswählen…</option><option value="prague5">Praha · Na Knížecí</option><option value="prague3">Praha · Vinohradská</option><option value="brno">Brno · Campus</option><option value="ostrava">Ostrava · Hrabová</option></select></label>
+        </div>
+        <label class="field">Deine Erfahrung<select name="zkusenost"><option value="">Auswählen…</option><option value="zero">Ich fange bei null an</option><option value="fit">Ich trainiere, aber kein HYROX</option><option value="htc">Ich kenne HYROX-Kurse</option><option value="race">Ich laufe Rennen</option></select></label>
+        <label class="field">Nachricht (optional)<textarea name="zprava" maxlength="1000" placeholder="Was möchtest du wissen? Welche Zeiten passen dir?"></textarea></label>
+        <label class="consent field"><input type="checkbox" name="souhlas" value="1" required><span>Ich stimme der Verarbeitung meiner personenbezogenen Daten zu, damit ihr euch melden könnt. Verantwortlich: Ladislav Suchánek, info@hyrox-czech.cz. Wir geben die Daten nicht weiter und löschen sie auf Wunsch.</span></label>
+        <button class="btn btn-red field" type="submit">Senden</button>
+        <p class="msg" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+
   <section class="clubs" id="kluby">
     <div class="wrap">
       <div class="sec-head">
@@ -1111,5 +1158,24 @@ h1,h2,h3{font-weight:700;letter-spacing:0}
     <span><a href="https://www.formfactory.cz/en/hyrox/" target="_blank" rel="noopener">formfactory.cz/hyrox</a> · <a href="https://www.instagram.com/hyroxprague/" target="_blank" rel="noopener">@hyroxprague</a> · <a href="#" onclick="window.cookieSettings&&cookieSettings();return false">Cookies</a></span>
   </div>
 </footer>
+<script>
+(function(){
+  document.querySelectorAll('form.lead-form').forEach(function(f){
+    var msg=f.querySelector('.msg'), btn=f.querySelector('button[type=submit]');
+    f.addEventListener('submit',function(e){
+      e.preventDefault();
+      var d=f.dataset;
+      var fd=new FormData(f);
+      if(!fd.get('jmeno')||!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(fd.get('email')||'')||!fd.get('souhlas')){msg.className='msg err';msg.textContent=d.invalid;return;}
+      fd.set('stranka',location.pathname);
+      btn.disabled=true;var label=btn.textContent;btn.textContent=d.sending;msg.textContent='';
+      fetch('/api/sber',{method:'POST',body:fd}).then(function(r){return r.json().then(function(j){if(!r.ok||!j.ok)throw new Error(j.error||r.status);});})
+      .then(function(){f.classList.add('done');msg.className='msg ok';msg.textContent=d.ok;
+        try{window.gtag&&gtag('event','generate_lead',{form_name:fd.get('formular')});}catch(_){}})
+      .catch(function(){msg.className='msg err';msg.textContent=d.err;btn.disabled=false;btn.textContent=label;});
+    });
+  });
+})();
+</script>
 </body>
 </html>

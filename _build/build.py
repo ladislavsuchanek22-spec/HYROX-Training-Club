@@ -9,6 +9,7 @@ import raceprep
 import workshops
 import finder
 import competitors
+import forms
 
 STYLE = open(sys.argv[1]).read().replace('url("img/sled.webp")', 'url("/img/sled.webp")')
 OUT = sys.argv[2]
@@ -606,6 +607,7 @@ def page(lang):
 {workshops.CSS}
 {INVITE_CSS}
 {competitors.CSS}
+{forms.CSS}
 <style>body{{margin:0}}[hidden]{{display:none!important}}</style>
 <script>if(/(invite|recovery|confirmation|email_change)_token=/.test(location.hash))location.replace("/portal/"+location.hash)</script>
 {workshops.jsonld()}
@@ -781,6 +783,7 @@ def page(lang):
 
   {workshops.section(lang)}
   {finder.section(lang, t, CLUBS, FF_FIRST[lang], _tt_load())}
+{forms.first_lesson(lang)}
   <section class="clubs" id="kluby">
     <div class="wrap">
       <div class="sec-head">
@@ -823,6 +826,7 @@ def page(lang):
     <span>{RATE_FOOT if lang == "cs" else ""}<a href="{FF_HYROX[lang]}" target="_blank" rel="noopener">formfactory.cz/hyrox</a> · <a href="https://www.instagram.com/hyroxprague/" target="_blank" rel="noopener">@hyroxprague</a> · <a href="#" onclick="window.cookieSettings&&cookieSettings();return false">Cookies</a></span>
   </div>
 </footer>
+{forms.JS}
 </body>
 </html>
 '''
@@ -1031,6 +1035,7 @@ def city_page(slug):
 {STYLE}
 {EXTRA_CSS}
 {competitors.CSS}
+{forms.CSS}
 <style>body{{margin:0}}[hidden]{{display:none!important}}.hero h1{{font-size:clamp(48px,9vw,120px)}}</style>
 </head>
 <body>
@@ -1069,6 +1074,7 @@ def city_page(slug):
   </section>
 
 {timetable_html(c["clubs"], c["loc"])}
+{forms.first_lesson("cs", c["clubs"][0])}
   <section class="clubs" id="kluby">
     <div class="wrap">
       <div class="sec-head">
@@ -1135,6 +1141,7 @@ def city_page(slug):
     <span>{RATE_FOOT}<a href="{FF_HYROX["cs"]}" target="_blank" rel="noopener">formfactory.cz/hyrox</a> · <a href="https://www.instagram.com/hyroxprague/" target="_blank" rel="noopener">@hyroxprague</a> · <a href="#" onclick="window.cookieSettings&&cookieSettings();return false">Cookies</a></span>
   </div>
 </footer>
+{forms.JS}
 </body>
 </html>
 '''
