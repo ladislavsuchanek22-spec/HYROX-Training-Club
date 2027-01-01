@@ -40,7 +40,7 @@ export default {
     if (/^\/(portal-files|netlify|_build|worker)(\/|$)/.test(url.pathname)) return notFound(env, req);
 
     // Přihlášky a formuláře -> společná databáze všech webů (prihlasky-vsechny-weby)
-    if (url.pathname === "/api/sber") return handleSber(req, env, "hyroxtrainingclub.cz", "Souhlas se zpracováním osobních údajů pro odpověď na dotaz (správce Ladislav Suchánek, info@hyrox-czech.cz)");
+    if (url.pathname === "/api/sber") return handleSber(req, env, "hyroxtrainingclub.cz", "Souhlas se zpracováním osobních údajů pro odpověď na dotaz (správce Ladislav Suchánek, IČO 73562769, info@hyrox-czech.cz)");
 
     // Portál: přihlášení a PDF obsluhuje Netlify
     if (url.pathname.startsWith("/.netlify/") || url.pathname.startsWith("/api/portal-files")) {
