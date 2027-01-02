@@ -10,6 +10,7 @@ import workshops
 import finder
 import competitors
 import forms
+import lessonvid
 
 STYLE = open(sys.argv[1]).read().replace('url("img/sled.webp")', 'url("/img/sled.webp")')
 OUT = sys.argv[2]
@@ -455,7 +456,7 @@ def meter(n, t):
     return f'<div class="meter" aria-label="{t["int"]} {n}/5">' + "".join('<i class="on"></i>' if i < n else "<i></i>" for i in range(5)) + "</div>"
 
 
-def prog(key, name, n, t):
+def prog(key, name, n, t, vid=False):
     return f'''<article class="prog">
           <span class="tag">{t[key+"_tag"]}</span>
           <h3>{name}</h3>
@@ -463,6 +464,7 @@ def prog(key, name, n, t):
           <p class="claim">{t[key+"_claim"]}</p>
           <ul><li>{t[key+"_l1"]}</li><li>{t[key+"_l2"]}</li><li>{t[key+"_l3"]}</li></ul>
           <p class="who"><b>{t["who"]}</b> {t[key+"_who"]}</p>
+          {lessonvid.card(key) if vid else ""}
         </article>'''
 
 
@@ -608,6 +610,7 @@ def page(lang):
 {INVITE_CSS}
 {competitors.CSS}
 {forms.CSS}
+{lessonvid.CSS if lang == "cs" else ""}
 <style>body{{margin:0}}[hidden]{{display:none!important}}</style>
 <script>if(/(invite|recovery|confirmation|email_change)_token=/.test(location.hash))location.replace("/portal/"+location.hash)</script>
 {workshops.jsonld()}
@@ -690,10 +693,10 @@ def page(lang):
         <p class="lead">{t["pr_lead"]}</p>
       </div>
       <div class="prog-grid">
-        {prog("f", "Foundational", 2, t)}
-        {prog("e", "Engine", 4, t)}
-        {prog("p", "Power", 4, t)}
-        {prog("c", "Complete", 5, t)}
+        {prog("f", "Foundational", 2, t, lang == "cs")}
+        {prog("e", "Engine", 4, t, lang == "cs")}
+        {prog("p", "Power", 4, t, lang == "cs")}
+        {prog("c", "Complete", 5, t, lang == "cs")}
       </div>
       <div class="prog-note"><span class="ic">↻</span><p>{t["pr_note"]}</p></div>
     </div>
@@ -827,6 +830,7 @@ def page(lang):
   </div>
 </footer>
 {forms.JS}
+{lessonvid.JS if lang == "cs" else ""}
 </body>
 </html>
 '''
@@ -1036,6 +1040,7 @@ def city_page(slug):
 {EXTRA_CSS}
 {competitors.CSS}
 {forms.CSS}
+{lessonvid.CSS if slug == "praha" else ""}
 <style>body{{margin:0}}[hidden]{{display:none!important}}.hero h1{{font-size:clamp(48px,9vw,120px)}}</style>
 </head>
 <body>
@@ -1094,10 +1099,10 @@ def city_page(slug):
         <p class="lead">{t["pr_lead"]}</p>
       </div>
       <div class="prog-grid">
-        {prog("f", "Foundational", 2, t)}
-        {prog("e", "Engine", 4, t)}
-        {prog("p", "Power", 4, t)}
-        {prog("c", "Complete", 5, t)}
+        {prog("f", "Foundational", 2, t, slug == "praha")}
+        {prog("e", "Engine", 4, t, slug == "praha")}
+        {prog("p", "Power", 4, t, slug == "praha")}
+        {prog("c", "Complete", 5, t, slug == "praha")}
       </div>
       <div class="prog-note"><span class="ic">↻</span><p>{t["pr_note"]}</p></div>
     </div>
@@ -1142,6 +1147,7 @@ def city_page(slug):
   </div>
 </footer>
 {forms.JS}
+{lessonvid.JS if slug == "praha" else ""}
 </body>
 </html>
 '''

@@ -386,6 +386,21 @@ h1,h2,h3{font-weight:700;letter-spacing:0}
 .lead-form.done .field{display:none}
 @media (max-width:860px){.lead-sec .wrap{grid-template-columns:1fr;gap:28px}.lead-form .row{grid-template-columns:1fr}}
 </style>
+<style>
+.lv{display:flex;align-items:center;gap:14px;width:100%;margin-top:4px;padding:10px;background:transparent;border:1px solid var(--line);border-radius:var(--radius);color:var(--fg);font:inherit;text-align:left;cursor:pointer;transition:border-color .2s,background .2s}
+.lv:hover,.lv:focus-visible{border-color:var(--red-hi);background:rgba(196,29,62,.08);outline:none}
+.lv-thumb{position:relative;flex:0 0 54px;height:96px;border-radius:6px;overflow:hidden;background:#000}
+.lv-thumb img{width:100%;height:100%;object-fit:cover;display:block;opacity:.85}
+.lv-thumb i{position:absolute;inset:0;display:grid;place-items:center;font-style:normal;font-size:18px;color:#fff;text-shadow:0 1px 6px rgba(0,0,0,.7)}
+.lv-txt{display:flex;flex-direction:column;gap:4px;min-width:0}
+.lv-txt b{font-weight:700;font-size:16px}
+.lv-txt small{color:var(--muted);font-size:13px;line-height:1.3}
+.lv-dlg{padding:0;border:0;background:transparent;max-width:min(420px,92vw);width:100%;overflow:visible}
+.lv-dlg::backdrop{background:rgba(0,0,0,.82)}
+.lv-dlg video{display:block;width:100%;max-height:86vh;aspect-ratio:9/16;background:#000;border-radius:var(--radius)}
+.lv-x{position:absolute;top:-44px;right:0;width:36px;height:36px;border:1px solid rgba(255,255,255,.4);border-radius:50%;background:rgba(0,0,0,.5);color:#fff;font-size:20px;line-height:1;cursor:pointer}
+.lv-x:hover{border-color:#fff}
+</style>
 <style>body{margin:0}[hidden]{display:none!important}.hero h1{font-size:clamp(48px,9vw,120px)}</style>
 </head>
 <body>
@@ -512,6 +527,10 @@ h1,h2,h3{font-weight:700;letter-spacing:0}
           <p class="claim">Kruhový trénink, který má smysl.</p>
           <ul><li>síla a vytrvalost v jednom</li><li>aerobní kapacita</li><li>technika, obratnost, mobilita</li></ul>
           <p class="who"><b>Pro koho:</b> pro začátečníky ideální, pro pokročilé pořád poctivá práce. Škáluje se na každou úroveň.</p>
+          <button type="button" class="lv" data-v="foundational" data-n="Foundational" aria-label="Pustit video o lekci Foundational">
+            <span class="lv-thumb"><img loading="lazy" decoding="async" src="/img/lekce-foundational.webp" alt="" width="54" height="96"><i aria-hidden="true">▶</i></span>
+            <span class="lv-txt"><b>Pusť si video</b><small>Co tě na lekci čeká · 49 s</small></span>
+          </button>
         </article>
         <article class="prog">
           <span class="tag">Kondice</span>
@@ -520,6 +539,10 @@ h1,h2,h3{font-weight:700;letter-spacing:0}
           <p class="claim">Větší motor. Delší výkon.</p>
           <ul><li>aerobní výkon a tempo</li><li>laktátový práh a tolerance</li><li>efektivita na ergometrech</li></ul>
           <p class="who"><b>Pro koho:</b> pro silné lidi, kterým chybí výdrž, běh nebo jistota na SkiErgu a veslu.</p>
+          <button type="button" class="lv" data-v="engine" data-n="Engine" aria-label="Pustit video o lekci Engine">
+            <span class="lv-thumb"><img loading="lazy" decoding="async" src="/img/lekce-engine.webp" alt="" width="54" height="96"><i aria-hidden="true">▶</i></span>
+            <span class="lv-txt"><b>Pusť si video</b><small>Co tě na lekci čeká · 42 s</small></span>
+          </button>
         </article>
         <article class="prog">
           <span class="tag">Síla</span>
@@ -528,6 +551,10 @@ h1,h2,h3{font-weight:700;letter-spacing:0}
           <p class="claim">Síla, která drží i v 7. kilometru.</p>
           <ul><li>maximální a opakovaná síla</li><li>silová vytrvalost a výbušnost</li><li>práce se zátěží v čase</li></ul>
           <p class="who"><b>Pro koho:</b> pro běžce a vytrvalce, kterým na saních, výpadech a farmers carry dochází síla.</p>
+          <button type="button" class="lv" data-v="power" data-n="Power" aria-label="Pustit video o lekci Power">
+            <span class="lv-thumb"><img loading="lazy" decoding="async" src="/img/lekce-power.webp" alt="" width="54" height="96"><i aria-hidden="true">▶</i></span>
+            <span class="lv-txt"><b>Pusť si video</b><small>Co tě na lekci čeká · 48 s</small></span>
+          </button>
         </article>
         <article class="prog">
           <span class="tag">Race-specific</span>
@@ -536,6 +563,10 @@ h1,h2,h3{font-weight:700;letter-spacing:0}
           <p class="claim">HYROX v tréninkové podobě.</p>
           <ul><li>běh, stanice a přechody</li><li>kondice a síla zároveň</li><li>závodní rytmus a hlava</li></ul>
           <p class="who"><b>Pro koho:</b> pro každého, kdo má datum závodu v kalendáři a chce vědět, co ho čeká.</p>
+          <button type="button" class="lv" data-v="complete" data-n="Complete" aria-label="Pustit video o lekci Complete">
+            <span class="lv-thumb"><img loading="lazy" decoding="async" src="/img/lekce-complete.webp" alt="" width="54" height="96"><i aria-hidden="true">▶</i></span>
+            <span class="lv-txt"><b>Pusť si video</b><small>Co tě na lekci čeká · 42 s</small></span>
+          </button>
         </article>
       </div>
       <div class="prog-note"><span class="ic">↻</span><p><b>Směr si nevybíráš, program ho střídá za tebe.</b> Přijdeš na lekci a trenér ví, na čem se dnes pracuje. V průběhu týdnů projdeš základem, kondicí, silou i závodním propojením. Přesně tak se staví výkon, který vydrží celých 8 kilometrů.</p></div>
@@ -596,6 +627,29 @@ h1,h2,h3{font-weight:700;letter-spacing:0}
         try{window.gtag&&gtag('event','generate_lead',{form_name:fd.get('formular')});}catch(_){}})
       .catch(function(){msg.className='msg err';msg.textContent=d.err;btn.disabled=false;btn.textContent=label;});
     });
+  });
+})();
+</script>
+<script>
+(function(){
+  var d,v;
+  function make(){
+    d=document.createElement('dialog');d.className='lv-dlg';
+    d.innerHTML='<button type="button" class="lv-x" aria-label="Zavřít video">×</button><video controls playsinline preload="none" width="720" height="1280"></video>';
+    document.body.appendChild(d);v=d.querySelector('video');
+    d.querySelector('.lv-x').onclick=function(){d.close()};
+    d.addEventListener('click',function(e){if(e.target===d)d.close()});
+    d.addEventListener('close',function(){v.pause()});
+  }
+  document.addEventListener('click',function(e){
+    var b=e.target.closest&&e.target.closest('.lv');if(!b)return;
+    if(!d)make();
+    var s=b.getAttribute('data-v');
+    v.poster='/img/lekce-'+s+'.webp';v.src='/video/'+s+'.mp4';
+    v.setAttribute('aria-label','Video o lekci '+b.getAttribute('data-n'));
+    if(d.showModal)d.showModal();else d.setAttribute('open','');
+    var p=v.play();if(p&&p.catch)p.catch(function(){});
+    if(window.gtag)gtag('event','lesson_video_play',{video_title:'Lekce '+b.getAttribute('data-n')});
   });
 })();
 </script>

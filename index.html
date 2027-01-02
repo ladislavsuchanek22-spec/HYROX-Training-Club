@@ -572,6 +572,21 @@ h1,h2,h3{font-weight:700;letter-spacing:0}
 .lead-form.done .field{display:none}
 @media (max-width:860px){.lead-sec .wrap{grid-template-columns:1fr;gap:28px}.lead-form .row{grid-template-columns:1fr}}
 </style>
+<style>
+.lv{display:flex;align-items:center;gap:14px;width:100%;margin-top:4px;padding:10px;background:transparent;border:1px solid var(--line);border-radius:var(--radius);color:var(--fg);font:inherit;text-align:left;cursor:pointer;transition:border-color .2s,background .2s}
+.lv:hover,.lv:focus-visible{border-color:var(--red-hi);background:rgba(196,29,62,.08);outline:none}
+.lv-thumb{position:relative;flex:0 0 54px;height:96px;border-radius:6px;overflow:hidden;background:#000}
+.lv-thumb img{width:100%;height:100%;object-fit:cover;display:block;opacity:.85}
+.lv-thumb i{position:absolute;inset:0;display:grid;place-items:center;font-style:normal;font-size:18px;color:#fff;text-shadow:0 1px 6px rgba(0,0,0,.7)}
+.lv-txt{display:flex;flex-direction:column;gap:4px;min-width:0}
+.lv-txt b{font-weight:700;font-size:16px}
+.lv-txt small{color:var(--muted);font-size:13px;line-height:1.3}
+.lv-dlg{padding:0;border:0;background:transparent;max-width:min(420px,92vw);width:100%;overflow:visible}
+.lv-dlg::backdrop{background:rgba(0,0,0,.82)}
+.lv-dlg video{display:block;width:100%;max-height:86vh;aspect-ratio:9/16;background:#000;border-radius:var(--radius)}
+.lv-x{position:absolute;top:-44px;right:0;width:36px;height:36px;border:1px solid rgba(255,255,255,.4);border-radius:50%;background:rgba(0,0,0,.5);color:#fff;font-size:20px;line-height:1;cursor:pointer}
+.lv-x:hover{border-color:#fff}
+</style>
 <style>body{margin:0}[hidden]{display:none!important}</style>
 <script>if(/(invite|recovery|confirmation|email_change)_token=/.test(location.hash))location.replace("/portal/"+location.hash)</script>
 <script type="application/ld+json">[{"@context": "https://schema.org", "@type": "EducationEvent", "name": "HYROX Level 1 – Základní workshop", "description": "Jednodenní praktický workshop pro trenéry a instruktory, kteří chtějí vést HYROX lekce se strukturou a energií. Reálný trénink, technika, programming a nakonec si sám odvedeš část lekce.", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "eventStatus": "https://schema.org/EventScheduled", "inLanguage": "cs", "maximumAttendeeCapacity": 20, "location": {"@type": "Place", "name": "Form Factory Na Knížecí", "address": {"@type": "PostalAddress", "streetAddress": "Ostrovského 464/6", "postalCode": "150 00", "addressLocality": "Praha 5", "addressCountry": "CZ"}}, "performer": [{"@type": "Person", "name": "Ria Suchánek Hrušovská"}], "organizer": {"@type": "Organization", "name": "FF Academy", "url": "https://www.ff-academy.cz/"}, "image": ["https://hyroxtrainingclub.cz/img/group.jpg"], "offers": {"@type": "Offer", "price": 4990, "priceCurrency": "CZK", "url": "https://ucet.ff-academy.cz/calendar?view=Preview&schiid=37799446", "availability": "https://schema.org/InStock", "validFrom": "2026-10-27T00:00:00+01:00"}, "url": "https://www.ff-academy.cz/workshop/hyrox-level-1-zakladni-workshop-praha-7/", "startDate": "2027-01-16T09:00:00+01:00", "endDate": "2027-01-16T17:00:00+01:00"}, {"@context": "https://schema.org", "@type": "EducationEvent", "name": "Připrav se na HYROX systematicky – 12týdenní příprava s Riou a Láďou", "description": "Tříměsíční program pod vedením Rii a Ládi. Každé pondělí plán na celý týden, individuální pace zóny ze vstupního testu, vedené lekce ve Form Factory a 3 společné workshopy.", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "eventStatus": "https://schema.org/EventScheduled", "inLanguage": "cs", "maximumAttendeeCapacity": 50, "location": {"@type": "Place", "name": "Form Factory Na Knížecí", "address": {"@type": "PostalAddress", "streetAddress": "Ostrovského 464/6", "postalCode": "150 00", "addressLocality": "Praha 5", "addressCountry": "CZ"}}, "performer": [{"@type": "Person", "name": "Ladislav Suchánek"}, {"@type": "Person", "name": "Ria Suchánek Hrušovská"}], "organizer": {"@type": "Organization", "name": "FF Academy", "url": "https://www.ff-academy.cz/"}, "image": ["https://hyroxtrainingclub.cz/img/coaches.jpg"], "offers": {"@type": "Offer", "price": 8990, "priceCurrency": "CZK", "url": "https://ucet.ff-academy.cz/calendar?view=Preview&schiid=37801412", "availability": "https://schema.org/InStock", "validFrom": "2026-10-27T00:00:00+01:00"}, "url": "https://www.ff-academy.cz/kurz/priprav-se-na-hyrox-systematicky/", "startDate": "2027-01-17", "endDate": "2027-04-11"}, {"@context": "https://schema.org", "@type": "EducationEvent", "name": "HYROX Technický workshop – Koučování všech 8 stanic", "description": "Naučíš se koučovat HYROX stanice tak, aby lidi na tvých lekcích makali technicky správně, i když už nemůžou. Každou stanici si vyzkoušíš na sobě a hned ji koučuješ na ostatních.", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "eventStatus": "https://schema.org/EventScheduled", "inLanguage": "cs", "maximumAttendeeCapacity": 20, "location": {"@type": "Place", "name": "Form Factory Na Knížecí", "address": {"@type": "PostalAddress", "streetAddress": "Ostrovského 464/6", "postalCode": "150 00", "addressLocality": "Praha 5", "addressCountry": "CZ"}}, "performer": [{"@type": "Person", "name": "Ria Suchánek Hrušovská"}], "organizer": {"@type": "Organization", "name": "FF Academy", "url": "https://www.ff-academy.cz/"}, "image": ["https://hyroxtrainingclub.cz/img/sled.jpg"], "offers": {"@type": "Offer", "price": 2990, "priceCurrency": "CZK", "url": "https://ucet.ff-academy.cz/calendar?view=Preview&schiid=37799450", "availability": "https://schema.org/InStock", "validFrom": "2026-10-27T00:00:00+01:00"}, "url": "https://www.ff-academy.cz/workshop/hyrox-level-1-zakladni-workshop-praha-6/", "startDate": "2027-01-30T11:00:00+01:00", "endDate": "2027-01-30T15:00:00+01:00"}, {"@context": "https://schema.org", "@type": "EducationEvent", "name": "HYROX Running Masterclass – Compromised Running pro závodníky", "description": "Co se děje s tělem po odchodu ze stanice, proč jsou nohy těžké a jak v únavě pořád běžet. Pacing, rozložení sil a regenerace pro závodníky všech úrovní.", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "eventStatus": "https://schema.org/EventScheduled", "inLanguage": "cs", "maximumAttendeeCapacity": 30, "location": {"@type": "Place", "name": "Form Factory Vinohradská", "address": {"@type": "PostalAddress", "streetAddress": "Vinohradská 190", "postalCode": "130 00", "addressLocality": "Praha 3", "addressCountry": "CZ"}}, "performer": [{"@type": "Person", "name": "Robert Kleiner"}], "organizer": {"@type": "Organization", "name": "FF Academy", "url": "https://www.ff-academy.cz/"}, "image": ["https://hyroxtrainingclub.cz/img/stations.jpg"], "offers": {"@type": "Offer", "price": 999, "priceCurrency": "CZK", "url": "https://ucet.ff-academy.cz/calendar?view=Preview&schiid=37810200", "availability": "https://schema.org/InStock", "validFrom": "2026-10-27T00:00:00+01:00"}, "url": "https://www.ff-academy.cz/hyrox/hyrox-running-masterclass-jak-zvladnout-compromised-running-a-podat-optimalni-bezecky-vykon-strategie-treninku-a-bezecke-pripravy-2/", "startDate": "2027-02-14T10:00:00+01:00", "endDate": "2027-02-14T12:00:00+01:00"}, {"@context": "https://schema.org", "@type": "EducationEvent", "name": "HYROX Running & Běžecká metodika – Od pocitu po laktát a watty", "description": "Jak připravit klienty na běh v HYROXu. Řízení tréninku od vnímané intenzity přes laktátovou diagnostiku po watty a běžeckou biomechaniku. Postupy, které použiješ hned.", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "eventStatus": "https://schema.org/EventScheduled", "inLanguage": "cs", "maximumAttendeeCapacity": 30, "location": {"@type": "Place", "name": "Form Factory Vinohradská", "address": {"@type": "PostalAddress", "streetAddress": "Vinohradská 190", "postalCode": "130 00", "addressLocality": "Praha 3", "addressCountry": "CZ"}}, "performer": [{"@type": "Person", "name": "Robert Kleiner"}, {"@type": "Person", "name": "Ria Suchánek Hrušovská"}], "organizer": {"@type": "Organization", "name": "FF Academy", "url": "https://www.ff-academy.cz/"}, "image": ["https://hyroxtrainingclub.cz/img/test.jpg"], "offers": {"@type": "Offer", "price": 999, "priceCurrency": "CZK", "url": "https://ucet.ff-academy.cz/calendar?view=Preview&schiid=37810201", "availability": "https://schema.org/InStock", "validFrom": "2026-10-27T00:00:00+01:00"}, "url": "https://www.ff-academy.cz/hyrox/hyrox-running-bezecka-metodika-trenink-bezecka-priprava-a-zavodni-strategie-od-subjektivniho-pocitu-po-laktat-a-watty-2/", "startDate": "2027-02-14T13:00:00+01:00", "endDate": "2027-02-14T15:00:00+01:00"}]</script>
@@ -682,6 +697,10 @@ h1,h2,h3{font-weight:700;letter-spacing:0}
           <p class="claim">Kruhový trénink, který má smysl.</p>
           <ul><li>síla a vytrvalost v jednom</li><li>aerobní kapacita</li><li>technika, obratnost, mobilita</li></ul>
           <p class="who"><b>Pro koho:</b> pro začátečníky ideální, pro pokročilé pořád poctivá práce. Škáluje se na každou úroveň.</p>
+          <button type="button" class="lv" data-v="foundational" data-n="Foundational" aria-label="Pustit video o lekci Foundational">
+            <span class="lv-thumb"><img loading="lazy" decoding="async" src="/img/lekce-foundational.webp" alt="" width="54" height="96"><i aria-hidden="true">▶</i></span>
+            <span class="lv-txt"><b>Pusť si video</b><small>Co tě na lekci čeká · 49 s</small></span>
+          </button>
         </article>
         <article class="prog">
           <span class="tag">Kondice</span>
@@ -690,6 +709,10 @@ h1,h2,h3{font-weight:700;letter-spacing:0}
           <p class="claim">Větší motor. Delší výkon.</p>
           <ul><li>aerobní výkon a tempo</li><li>laktátový práh a tolerance</li><li>efektivita na ergometrech</li></ul>
           <p class="who"><b>Pro koho:</b> pro silné lidi, kterým chybí výdrž, běh nebo jistota na SkiErgu a veslu.</p>
+          <button type="button" class="lv" data-v="engine" data-n="Engine" aria-label="Pustit video o lekci Engine">
+            <span class="lv-thumb"><img loading="lazy" decoding="async" src="/img/lekce-engine.webp" alt="" width="54" height="96"><i aria-hidden="true">▶</i></span>
+            <span class="lv-txt"><b>Pusť si video</b><small>Co tě na lekci čeká · 42 s</small></span>
+          </button>
         </article>
         <article class="prog">
           <span class="tag">Síla</span>
@@ -698,6 +721,10 @@ h1,h2,h3{font-weight:700;letter-spacing:0}
           <p class="claim">Síla, která drží i v 7. kilometru.</p>
           <ul><li>maximální a opakovaná síla</li><li>silová vytrvalost a výbušnost</li><li>práce se zátěží v čase</li></ul>
           <p class="who"><b>Pro koho:</b> pro běžce a vytrvalce, kterým na saních, výpadech a farmers carry dochází síla.</p>
+          <button type="button" class="lv" data-v="power" data-n="Power" aria-label="Pustit video o lekci Power">
+            <span class="lv-thumb"><img loading="lazy" decoding="async" src="/img/lekce-power.webp" alt="" width="54" height="96"><i aria-hidden="true">▶</i></span>
+            <span class="lv-txt"><b>Pusť si video</b><small>Co tě na lekci čeká · 48 s</small></span>
+          </button>
         </article>
         <article class="prog">
           <span class="tag">Race-specific</span>
@@ -706,6 +733,10 @@ h1,h2,h3{font-weight:700;letter-spacing:0}
           <p class="claim">HYROX v tréninkové podobě.</p>
           <ul><li>běh, stanice a přechody</li><li>kondice a síla zároveň</li><li>závodní rytmus a hlava</li></ul>
           <p class="who"><b>Pro koho:</b> pro každého, kdo má datum závodu v kalendáři a chce vědět, co ho čeká.</p>
+          <button type="button" class="lv" data-v="complete" data-n="Complete" aria-label="Pustit video o lekci Complete">
+            <span class="lv-thumb"><img loading="lazy" decoding="async" src="/img/lekce-complete.webp" alt="" width="54" height="96"><i aria-hidden="true">▶</i></span>
+            <span class="lv-txt"><b>Pusť si video</b><small>Co tě na lekci čeká · 42 s</small></span>
+          </button>
         </article>
       </div>
       <div class="prog-note"><span class="ic">↻</span><p><b>Směr si nevybíráš, program ho střídá za tebe.</b> Přijdeš na lekci a trenér ví, na čem se dnes pracuje. V průběhu týdnů projdeš základem, kondicí, silou i závodním propojením. Přesně tak se staví výkon, který vydrží celých 8 kilometrů.</p></div>
@@ -1195,6 +1226,29 @@ h1,h2,h3{font-weight:700;letter-spacing:0}
         try{window.gtag&&gtag('event','generate_lead',{form_name:fd.get('formular')});}catch(_){}})
       .catch(function(){msg.className='msg err';msg.textContent=d.err;btn.disabled=false;btn.textContent=label;});
     });
+  });
+})();
+</script>
+<script>
+(function(){
+  var d,v;
+  function make(){
+    d=document.createElement('dialog');d.className='lv-dlg';
+    d.innerHTML='<button type="button" class="lv-x" aria-label="Zavřít video">×</button><video controls playsinline preload="none" width="720" height="1280"></video>';
+    document.body.appendChild(d);v=d.querySelector('video');
+    d.querySelector('.lv-x').onclick=function(){d.close()};
+    d.addEventListener('click',function(e){if(e.target===d)d.close()});
+    d.addEventListener('close',function(){v.pause()});
+  }
+  document.addEventListener('click',function(e){
+    var b=e.target.closest&&e.target.closest('.lv');if(!b)return;
+    if(!d)make();
+    var s=b.getAttribute('data-v');
+    v.poster='/img/lekce-'+s+'.webp';v.src='/video/'+s+'.mp4';
+    v.setAttribute('aria-label','Video o lekci '+b.getAttribute('data-n'));
+    if(d.showModal)d.showModal();else d.setAttribute('open','');
+    var p=v.play();if(p&&p.catch)p.catch(function(){});
+    if(window.gtag)gtag('event','lesson_video_play',{video_title:'Lekce '+b.getAttribute('data-n')});
   });
 })();
 </script>
