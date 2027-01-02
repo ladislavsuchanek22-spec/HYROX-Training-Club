@@ -11,6 +11,7 @@ import finder
 import competitors
 import forms
 import lessonvid
+import ffgbill
 
 STYLE = open(sys.argv[1]).read().replace('url("img/sled.webp")', 'url("/img/sled.webp")')
 OUT = sys.argv[2]
@@ -637,6 +638,7 @@ def page(lang):
 {competitors.CSS}
 {forms.CSS}
 {lessonvid.CSS if lang == "cs" else ""}
+{ffgbill.CSS}
 <style>body{{margin:0}}[hidden]{{display:none!important}}</style>
 <script>if(/(invite|recovery|confirmation|email_change)_token=/.test(location.hash))location.replace("/portal/"+location.hash)</script>
 {workshops.jsonld()}
@@ -687,6 +689,7 @@ def page(lang):
       <div class="stat"><strong>4</strong><span>{t["st4"]}</span></div>
     </div>
   </div>
+{ffgbill.section(lang)}
 
   <section class="about" id="klub">
     <div class="wrap">
@@ -745,7 +748,6 @@ def page(lang):
         <div><b>{t["t2h"]}</b><p>{t["t2t"]}</p></div>
         <div><b>{t["t3h"]}</b><p>{t["t3t"]}</p></div>
       </div>
-      <div class="prog-note"><span class="ic">→</span><p><b>{t["ffg_b"]}.</b> {t["ffg_t"]} {ffg_links(lang)}</p></div>
     </div>
   </section>
 
@@ -857,6 +859,7 @@ def page(lang):
 </footer>
 {forms.JS}
 {lessonvid.JS if lang == "cs" else ""}
+{ffgbill.JS}
 </body>
 </html>
 '''
@@ -1067,6 +1070,7 @@ def city_page(slug):
 {competitors.CSS}
 {forms.CSS}
 {lessonvid.CSS if slug == "praha" else ""}
+{ffgbill.CSS if slug in ("praha", "brno") else ""}
 <style>body{{margin:0}}[hidden]{{display:none!important}}.hero h1{{font-size:clamp(48px,9vw,120px)}}</style>
 </head>
 <body>
@@ -1131,9 +1135,9 @@ def city_page(slug):
         {prog("c", "Complete", 5, t, slug == "praha")}
       </div>
       <div class="prog-note"><span class="ic">↻</span><p>{t["pr_note"]}</p></div>
-      {city_ffg(slug)}
     </div>
   </section>
+{ffgbill.section("cs", slug) if slug in ("praha", "brno") else ""}
 
   <section class="how">
     <div class="wrap">
@@ -1175,6 +1179,7 @@ def city_page(slug):
 </footer>
 {forms.JS}
 {lessonvid.JS if slug == "praha" else ""}
+{ffgbill.JS if slug in ("praha", "brno") else ""}
 </body>
 </html>
 '''

@@ -573,6 +573,29 @@ h1,h2,h3{font-weight:700;letter-spacing:0}
 @media (max-width:860px){.lead-sec .wrap{grid-template-columns:1fr;gap:28px}.lead-form .row{grid-template-columns:1fr}}
 </style>
 
+<style>
+.ffb{position:relative;padding:clamp(72px,9vw,120px) 0;background:#000 url(/img/ffg-gym.webp) center/cover no-repeat;border-top:4px solid var(--red-hi);border-bottom:1px solid var(--line);overflow:hidden}
+.ffb::before{content:"";position:absolute;inset:0;background:linear-gradient(100deg,rgba(0,0,0,.94) 0%,rgba(0,0,0,.82) 45%,rgba(10,0,4,.7) 100%)}
+.ffb .wrap{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.35fr);gap:clamp(32px,5vw,72px);align-items:center}
+.ffb-head h2{font-size:clamp(52px,7.4vw,112px);line-height:.88;margin:14px 0 22px}
+.ffb-head .lead{max-width:460px}
+.ffb-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.ffb-one .ffb-grid{grid-template-columns:1fr;max-width:520px}
+.ffb-card{background:rgba(0,0,0,.72);backdrop-filter:blur(6px);border:1px solid var(--line);border-top:4px solid var(--red-hi);padding:26px 24px 24px;display:flex;flex-direction:column;gap:10px;min-width:0}
+.ffb-top{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.ffb-vol{font:800 14px/1 var(--f-display);letter-spacing:.14em;color:#000;background:var(--yellow);padding:6px 9px}
+.ffb-cd{font:600 12px/1 var(--f-body);letter-spacing:.12em;text-transform:uppercase;color:var(--yellow)}
+.ffb-card h3{font-size:clamp(48px,5vw,72px);line-height:.9;margin:6px 0 2px}
+.ffb-day{font-weight:700;color:var(--fg);margin:0}
+.ffb-club{color:var(--muted);margin:0}
+.ffb-what{color:var(--fg);margin:6px 0 0;line-height:1.45}
+.ffb-facts{display:flex;gap:22px;margin:8px 0 4px;padding-top:12px;border-top:1px dashed var(--line);color:var(--muted)}
+.ffb-facts b{font:800 26px/1 var(--f-display);color:var(--fg);margin-right:4px}
+.ffb-cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:auto;padding-top:10px}
+.ffb-cta .btn{padding:13px 18px;font-size:15px}
+@media (max-width:1000px){.ffb .wrap{grid-template-columns:1fr}}
+@media (max-width:640px){.ffb-grid{grid-template-columns:1fr}.ffb-cta .btn{flex:1 1 auto;justify-content:center}}
+</style>
 <style>body{margin:0}[hidden]{display:none!important}</style>
 <script>if(/(invite|recovery|confirmation|email_change)_token=/.test(location.hash))location.replace("/portal/"+location.hash)</script>
 <script type="application/ld+json">[{"@context": "https://schema.org", "@type": "EducationEvent", "name": "HYROX Level 1 – Základní workshop", "description": "Jednodenní praktický workshop pro trenéry a instruktory, kteří chtějí vést HYROX lekce se strukturou a energií. Reálný trénink, technika, programming a nakonec si sám odvedeš část lekce.", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "eventStatus": "https://schema.org/EventScheduled", "inLanguage": "cs", "maximumAttendeeCapacity": 20, "location": {"@type": "Place", "name": "Form Factory Na Knížecí", "address": {"@type": "PostalAddress", "streetAddress": "Ostrovského 464/6", "postalCode": "150 00", "addressLocality": "Praha 5", "addressCountry": "CZ"}}, "performer": [{"@type": "Person", "name": "Ria Suchánek Hrušovská"}], "organizer": {"@type": "Organization", "name": "FF Academy", "url": "https://www.ff-academy.cz/"}, "image": ["https://hyroxtrainingclub.cz/img/group.jpg"], "offers": {"@type": "Offer", "price": 4990, "priceCurrency": "CZK", "url": "https://ucet.ff-academy.cz/calendar?view=Preview&schiid=37799446", "availability": "https://schema.org/InStock", "validFrom": "2026-10-27T00:00:00+01:00"}, "url": "https://www.ff-academy.cz/workshop/hyrox-level-1-zakladni-workshop-praha-7/", "startDate": "2027-01-16T09:00:00+01:00", "endDate": "2027-01-16T17:00:00+01:00"}, {"@context": "https://schema.org", "@type": "EducationEvent", "name": "Připrav se na HYROX systematicky – 12týdenní příprava s Riou a Láďou", "description": "Tříměsíční program pod vedením Rii a Ládi. Každé pondělí plán na celý týden, individuální pace zóny ze vstupního testu, vedené lekce ve Form Factory a 3 společné workshopy.", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "eventStatus": "https://schema.org/EventScheduled", "inLanguage": "cs", "maximumAttendeeCapacity": 50, "location": {"@type": "Place", "name": "Form Factory Na Knížecí", "address": {"@type": "PostalAddress", "streetAddress": "Ostrovského 464/6", "postalCode": "150 00", "addressLocality": "Praha 5", "addressCountry": "CZ"}}, "performer": [{"@type": "Person", "name": "Ladislav Suchánek"}, {"@type": "Person", "name": "Ria Suchánek Hrušovská"}], "organizer": {"@type": "Organization", "name": "FF Academy", "url": "https://www.ff-academy.cz/"}, "image": ["https://hyroxtrainingclub.cz/img/coaches.jpg"], "offers": {"@type": "Offer", "price": 8990, "priceCurrency": "CZK", "url": "https://ucet.ff-academy.cz/calendar?view=Preview&schiid=37801412", "availability": "https://schema.org/InStock", "validFrom": "2026-10-27T00:00:00+01:00"}, "url": "https://www.ff-academy.cz/kurz/priprav-se-na-hyrox-systematicky/", "startDate": "2027-01-17", "endDate": "2027-04-11"}, {"@context": "https://schema.org", "@type": "EducationEvent", "name": "HYROX Technický workshop – Koučování všech 8 stanic", "description": "Naučíš se koučovat HYROX stanice tak, aby lidi na tvých lekcích makali technicky správně, i když už nemůžou. Každou stanici si vyzkoušíš na sobě a hned ji koučuješ na ostatních.", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "eventStatus": "https://schema.org/EventScheduled", "inLanguage": "cs", "maximumAttendeeCapacity": 20, "location": {"@type": "Place", "name": "Form Factory Na Knížecí", "address": {"@type": "PostalAddress", "streetAddress": "Ostrovského 464/6", "postalCode": "150 00", "addressLocality": "Praha 5", "addressCountry": "CZ"}}, "performer": [{"@type": "Person", "name": "Ria Suchánek Hrušovská"}], "organizer": {"@type": "Organization", "name": "FF Academy", "url": "https://www.ff-academy.cz/"}, "image": ["https://hyroxtrainingclub.cz/img/sled.jpg"], "offers": {"@type": "Offer", "price": 2990, "priceCurrency": "CZK", "url": "https://ucet.ff-academy.cz/calendar?view=Preview&schiid=37799450", "availability": "https://schema.org/InStock", "validFrom": "2026-10-27T00:00:00+01:00"}, "url": "https://www.ff-academy.cz/workshop/hyrox-level-1-zakladni-workshop-praha-6/", "startDate": "2027-01-30T11:00:00+01:00", "endDate": "2027-01-30T15:00:00+01:00"}, {"@context": "https://schema.org", "@type": "EducationEvent", "name": "HYROX Running Masterclass – Compromised Running pro závodníky", "description": "Co se děje s tělem po odchodu ze stanice, proč jsou nohy těžké a jak v únavě pořád běžet. Pacing, rozložení sil a regenerace pro závodníky všech úrovní.", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "eventStatus": "https://schema.org/EventScheduled", "inLanguage": "cs", "maximumAttendeeCapacity": 30, "location": {"@type": "Place", "name": "Form Factory Vinohradská", "address": {"@type": "PostalAddress", "streetAddress": "Vinohradská 190", "postalCode": "130 00", "addressLocality": "Praha 3", "addressCountry": "CZ"}}, "performer": [{"@type": "Person", "name": "Robert Kleiner"}], "organizer": {"@type": "Organization", "name": "FF Academy", "url": "https://www.ff-academy.cz/"}, "image": ["https://hyroxtrainingclub.cz/img/stations.jpg"], "offers": {"@type": "Offer", "price": 999, "priceCurrency": "CZK", "url": "https://ucet.ff-academy.cz/calendar?view=Preview&schiid=37810200", "availability": "https://schema.org/InStock", "validFrom": "2026-10-27T00:00:00+01:00"}, "url": "https://www.ff-academy.cz/hyrox/hyrox-running-masterclass-jak-zvladnout-compromised-running-a-podat-optimalni-bezecky-vykon-strategie-treninku-a-bezecke-pripravy-2/", "startDate": "2027-02-14T10:00:00+01:00", "endDate": "2027-02-14T12:00:00+01:00"}, {"@context": "https://schema.org", "@type": "EducationEvent", "name": "HYROX Running & Běžecká metodika – Od pocitu po laktát a watty", "description": "Jak připravit klienty na běh v HYROXu. Řízení tréninku od vnímané intenzity přes laktátovou diagnostiku po watty a běžeckou biomechaniku. Postupy, které použiješ hned.", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "eventStatus": "https://schema.org/EventScheduled", "inLanguage": "cs", "maximumAttendeeCapacity": 30, "location": {"@type": "Place", "name": "Form Factory Vinohradská", "address": {"@type": "PostalAddress", "streetAddress": "Vinohradská 190", "postalCode": "130 00", "addressLocality": "Praha 3", "addressCountry": "CZ"}}, "performer": [{"@type": "Person", "name": "Robert Kleiner"}, {"@type": "Person", "name": "Ria Suchánek Hrušovská"}], "organizer": {"@type": "Organization", "name": "FF Academy", "url": "https://www.ff-academy.cz/"}, "image": ["https://hyroxtrainingclub.cz/img/test.jpg"], "offers": {"@type": "Offer", "price": 999, "priceCurrency": "CZK", "url": "https://ucet.ff-academy.cz/calendar?view=Preview&schiid=37810201", "availability": "https://schema.org/InStock", "validFrom": "2026-10-27T00:00:00+01:00"}, "url": "https://www.ff-academy.cz/hyrox/hyrox-running-bezecka-metodika-trenink-bezecka-priprava-a-zavodni-strategie-od-subjektivniho-pocitu-po-laktat-a-watty-2/", "startDate": "2027-02-14T13:00:00+01:00", "endDate": "2027-02-14T15:00:00+01:00"}]</script>
@@ -623,6 +646,42 @@ h1,h2,h3{font-weight:700;letter-spacing:0}
       <div class="stat"><strong>4</strong><span>kluby Form Factory</span></div>
     </div>
   </div>
+
+  <section class="ffb" id="games" data-end="2027-01-25" data-w="Zostało|dzień|dni|dni|Dziś zawody">
+    <div class="wrap">
+      <div class="ffb-head">
+        <p class="eyebrow">Zawody dla członków i gości</p>
+        <h2>Form Factory<br>Hybrid Games</h2>
+        <p class="lead">Sprawdź dzień zawodów na serio. Bez zapisów na wielki event, bez podróży. Przychodzisz do swojego klubu, dostajesz numer i startujesz.</p>
+      </div>
+      <div class="ffb-grid">
+        <article class="ffb-card">
+          <div class="ffb-top"><span class="ffb-vol">VOL 2</span><span class="ffb-cd" data-d="2027-01-23T09:00:00+01:00"></span></div>
+          <h3>Praga</h3>
+          <p class="ffb-day">Sobota 23.01.2027 · <span style="white-space:nowrap">9:00–16:00</span></p>
+          <p class="ffb-club">Form Factory Vinohradská</p>
+          <p class="ffb-what">Trzy workouty dla wszystkich, finał dla najlepszej czwórki.</p>
+          <div class="ffb-facts"><span><b>60</b> miejsc</span><span><b>549</b> CZK</span></div>
+          <div class="ffb-cta">
+            <a class="btn btn-red" href="https://vinohradska.formfactory.cz/calendar?day=23.01.2027&type=110192" target="_blank" rel="noopener" data-ffg="praha">Zarezerwuj miejsce →</a>
+            <a class="btn btn-ghost" href="https://formfactorygames.cz/en/praha/" target="_blank" rel="noopener" data-ffg="praha">Info o zawodach</a>
+          </div>
+        </article><article class="ffb-card">
+          <div class="ffb-top"><span class="ffb-vol">VOL 1</span><span class="ffb-cd" data-d="2027-01-24T09:00:00+01:00"></span></div>
+          <h3>Brno</h3>
+          <p class="ffb-day">Niedziela 24.01.2027 · <span style="white-space:nowrap">9:00–12:00</span></p>
+          <p class="ffb-club">Form Factory Campus</p>
+          <p class="ffb-what">Pięć stacji po cztery minuty, fale po dwie osoby.</p>
+          <div class="ffb-facts"><span><b>30</b> miejsc</span><span><b>349</b> CZK</span></div>
+          <div class="ffb-cta">
+            <a class="btn btn-red" href="https://campusbrno.formfactory.cz/calendar?day=24.01.2027&type=110193" target="_blank" rel="noopener" data-ffg="brno">Zarezerwuj miejsce →</a>
+            <a class="btn btn-ghost" href="https://formfactorygames.cz/en/brno/" target="_blank" rel="noopener" data-ffg="brno">Info o zawodach</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
 
   <section class="about" id="klub">
     <div class="wrap">
@@ -746,7 +805,6 @@ h1,h2,h3{font-weight:700;letter-spacing:0}
         <div><b>Przejścia i tempo</b><p>Roxzone, wejście na stację, pierwsze kroki po saniach. Tu giną minuty, których nikt nie widzi.</p></div>
         <div><b>Głowa na końcu</b><p>Wall balls po 7 km biegu to inne ćwiczenie niż na świeżo. Trenujemy pracę w zmęczeniu, nie tylko siłę.</p></div>
       </div>
-      <div class="prog-note"><span class="ic">→</span><p><b>Form Factory Hybrid Games · Praga 23.1. · Brno 24.1.2027.</b> Sprawdź dzień zawodów na serio. Praga VOL 2 w Form Factory Vinohradská: trzy workouty i finał dla najlepszej czwórki. Brno VOL 1 w Form Factory Campus: pięć stacji po cztery minuty. <a href="https://formfactorygames.cz/en/praha/" target="_blank" rel="noopener" style="white-space:nowrap">Praga VOL 2 →</a> <a href="https://formfactorygames.cz/en/brno/" target="_blank" rel="noopener" style="white-space:nowrap">Brno VOL 1 →</a></p></div>
     </div>
   </section>
 
@@ -1183,5 +1241,21 @@ h1,h2,h3{font-weight:700;letter-spacing:0}
 })();
 </script>
 
+<script>
+(function(){
+  var s=document.getElementById('games');if(!s)return;
+  var now=new Date();
+  if(now>=new Date(s.getAttribute('data-end')+'T00:00:00+01:00')){s.remove();return}
+  var w=s.getAttribute('data-w').split('|');
+  s.querySelectorAll('.ffb-cd').forEach(function(el){
+    var d=new Date(el.getAttribute('data-d')),days=Math.ceil((d.setHours(0,0,0,0)-new Date().setHours(0,0,0,0))/864e5);
+    if(days<0)return;
+    if(days===0){el.textContent=w[4];return}
+    var word=days===1?w[1]:(days<5?w[2]:w[3]);
+    el.textContent=(w[0]?w[0]+' ':'')+days+' '+word;
+  });
+  s.addEventListener('click',function(e){var a=e.target.closest('a[data-ffg]');if(a&&window.gtag)gtag('event','ffg_click',{race:a.getAttribute('data-ffg'),link_url:a.href})});
+})();
+</script>
 </body>
 </html>

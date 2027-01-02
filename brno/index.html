@@ -387,6 +387,29 @@ h1,h2,h3{font-weight:700;letter-spacing:0}
 @media (max-width:860px){.lead-sec .wrap{grid-template-columns:1fr;gap:28px}.lead-form .row{grid-template-columns:1fr}}
 </style>
 
+<style>
+.ffb{position:relative;padding:clamp(72px,9vw,120px) 0;background:#000 url(/img/ffg-gym.webp) center/cover no-repeat;border-top:4px solid var(--red-hi);border-bottom:1px solid var(--line);overflow:hidden}
+.ffb::before{content:"";position:absolute;inset:0;background:linear-gradient(100deg,rgba(0,0,0,.94) 0%,rgba(0,0,0,.82) 45%,rgba(10,0,4,.7) 100%)}
+.ffb .wrap{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.35fr);gap:clamp(32px,5vw,72px);align-items:center}
+.ffb-head h2{font-size:clamp(52px,7.4vw,112px);line-height:.88;margin:14px 0 22px}
+.ffb-head .lead{max-width:460px}
+.ffb-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.ffb-one .ffb-grid{grid-template-columns:1fr;max-width:520px}
+.ffb-card{background:rgba(0,0,0,.72);backdrop-filter:blur(6px);border:1px solid var(--line);border-top:4px solid var(--red-hi);padding:26px 24px 24px;display:flex;flex-direction:column;gap:10px;min-width:0}
+.ffb-top{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.ffb-vol{font:800 14px/1 var(--f-display);letter-spacing:.14em;color:#000;background:var(--yellow);padding:6px 9px}
+.ffb-cd{font:600 12px/1 var(--f-body);letter-spacing:.12em;text-transform:uppercase;color:var(--yellow)}
+.ffb-card h3{font-size:clamp(48px,5vw,72px);line-height:.9;margin:6px 0 2px}
+.ffb-day{font-weight:700;color:var(--fg);margin:0}
+.ffb-club{color:var(--muted);margin:0}
+.ffb-what{color:var(--fg);margin:6px 0 0;line-height:1.45}
+.ffb-facts{display:flex;gap:22px;margin:8px 0 4px;padding-top:12px;border-top:1px dashed var(--line);color:var(--muted)}
+.ffb-facts b{font:800 26px/1 var(--f-display);color:var(--fg);margin-right:4px}
+.ffb-cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:auto;padding-top:10px}
+.ffb-cta .btn{padding:13px 18px;font-size:15px}
+@media (max-width:1000px){.ffb .wrap{grid-template-columns:1fr}}
+@media (max-width:640px){.ffb-grid{grid-template-columns:1fr}.ffb-cta .btn{flex:1 1 auto;justify-content:center}}
+</style>
 <style>body{margin:0}[hidden]{display:none!important}.hero h1{font-size:clamp(48px,9vw,120px)}</style>
 </head>
 <body>
@@ -533,9 +556,33 @@ h1,h2,h3{font-weight:700;letter-spacing:0}
         </article>
       </div>
       <div class="prog-note"><span class="ic">↻</span><p><b>Směr si nevybíráš, program ho střídá za tebe.</b> Přijdeš na lekci a trenér ví, na čem se dnes pracuje. V průběhu týdnů projdeš základem, kondicí, silou i závodním propojením. Přesně tak se staví výkon, který vydrží celých 8 kilometrů.</p></div>
-      <div class="prog-note"><span class="ic">→</span><p><b>Form Factory Hybrid Games Brno VOL 1 · 24. 1. 2027.</b> První závod ve Form Factory Campus: pět stanovišť po čtyřech minutách. Vyzkoušej si závodní den naostro. <a href="https://formfactorygames.cz/brno/" target="_blank" rel="noopener" style="white-space:nowrap">Brno VOL 1 →</a></p></div>
     </div>
   </section>
+
+  <section class="ffb ffb-one" id="games" data-end="2027-01-25" data-w="Zbývá|den|dny|dní|Dnes závodíme">
+    <div class="wrap">
+      <div class="ffb-head">
+        <p class="eyebrow">Závod pro členy i veřejnost</p>
+        <h2>Form Factory<br>Hybrid Games</h2>
+        <p class="lead">Vyzkoušej si závodní den naostro. Žádná registrace na velký HYROX, žádné cestování. Přijdeš do svého klubu, dostaneš číslo a jdeš na to.</p>
+      </div>
+      <div class="ffb-grid">
+        <article class="ffb-card">
+          <div class="ffb-top"><span class="ffb-vol">VOL 1</span><span class="ffb-cd" data-d="2027-01-24T09:00:00+01:00"></span></div>
+          <h3>Brno</h3>
+          <p class="ffb-day">Neděle 24. 1. 2027 · <span style="white-space:nowrap">9:00–12:00</span></p>
+          <p class="ffb-club">Form Factory Campus</p>
+          <p class="ffb-what">Pět stanovišť po čtyřech minutách, vlny po dvou.</p>
+          <div class="ffb-facts"><span><b>30</b> míst</span><span><b>349</b> Kč</span></div>
+          <div class="ffb-cta">
+            <a class="btn btn-red" href="https://campusbrno.formfactory.cz/calendar?day=24.01.2027&type=110193" target="_blank" rel="noopener" data-ffg="brno">Rezervovat místo →</a>
+            <a class="btn btn-ghost" href="https://formfactorygames.cz/brno/" target="_blank" rel="noopener" data-ffg="brno">Info o závodě</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
 
   <section class="how">
     <div class="wrap">
@@ -595,5 +642,21 @@ h1,h2,h3{font-weight:700;letter-spacing:0}
 })();
 </script>
 
+<script>
+(function(){
+  var s=document.getElementById('games');if(!s)return;
+  var now=new Date();
+  if(now>=new Date(s.getAttribute('data-end')+'T00:00:00+01:00')){s.remove();return}
+  var w=s.getAttribute('data-w').split('|');
+  s.querySelectorAll('.ffb-cd').forEach(function(el){
+    var d=new Date(el.getAttribute('data-d')),days=Math.ceil((d.setHours(0,0,0,0)-new Date().setHours(0,0,0,0))/864e5);
+    if(days<0)return;
+    if(days===0){el.textContent=w[4];return}
+    var word=days===1?w[1]:(days<5?w[2]:w[3]);
+    el.textContent=(w[0]?w[0]+' ':'')+days+' '+word;
+  });
+  s.addEventListener('click',function(e){var a=e.target.closest('a[data-ffg]');if(a&&window.gtag)gtag('event','ffg_click',{race:a.getAttribute('data-ffg'),link_url:a.href})});
+})();
+</script>
 </body>
 </html>
