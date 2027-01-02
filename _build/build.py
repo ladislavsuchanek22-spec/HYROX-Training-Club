@@ -456,6 +456,32 @@ def meter(n, t):
     return f'<div class="meter" aria-label="{t["int"]} {n}/5">' + "".join('<i class="on"></i>' if i < n else "<i></i>" for i in range(5)) + "</div>"
 
 
+FFG_LINKS = {
+    "cs": (("Praha VOL 2 →", "https://formfactorygames.cz/praha/"), ("Brno VOL 1 →", "https://formfactorygames.cz/brno/")),
+    "en": (("Prague VOL 2 →", "https://formfactorygames.cz/en/praha/"), ("Brno VOL 1 →", "https://formfactorygames.cz/en/brno/")),
+    "de": (("Prag VOL 2 →", "https://formfactorygames.cz/en/praha/"), ("Brno VOL 1 →", "https://formfactorygames.cz/en/brno/")),
+    "pl": (("Praga VOL 2 →", "https://formfactorygames.cz/en/praha/"), ("Brno VOL 1 →", "https://formfactorygames.cz/en/brno/")),
+}
+
+
+def ffg_links(lang, only=None):
+    items = FFG_LINKS[lang] if only is None else (FFG_LINKS[lang][only],)
+    return " ".join(f'<a href="{u}" target="_blank" rel="noopener" style="white-space:nowrap">{n}</a>' for n, u in items)
+
+
+CITY_FFG = {
+    "praha": (0, "Form Factory Hybrid Games Praha VOL 2 · 23. 1. 2027.", "Závod ve Form Factory Vinohradská: tři workouty a finále pro nejlepší čtyři. Vyzkoušej si závodní den naostro."),
+    "brno": (1, "Form Factory Hybrid Games Brno VOL 1 · 24. 1. 2027.", "První závod ve Form Factory Campus: pět stanovišť po čtyřech minutách. Vyzkoušej si závodní den naostro."),
+}
+
+
+def city_ffg(slug):
+    if slug not in CITY_FFG:
+        return ""
+    i, b, txt = CITY_FFG[slug]
+    return f'<div class="prog-note"><span class="ic">→</span><p><b>{b}</b> {txt} {ffg_links("cs", i)}</p></div>'
+
+
 def prog(key, name, n, t, vid=False):
     return f'''<article class="prog">
           <span class="tag">{t[key+"_tag"]}</span>
@@ -719,7 +745,7 @@ def page(lang):
         <div><b>{t["t2h"]}</b><p>{t["t2t"]}</p></div>
         <div><b>{t["t3h"]}</b><p>{t["t3t"]}</p></div>
       </div>
-      <div class="prog-note"><span class="ic">→</span><p><b>{t["ffg_b"]}.</b> {t["ffg_t"]} <a href="{net.url("ffg", lang)}" target="_blank" rel="noopener">{t["ffg_link"]}</a></p></div>
+      <div class="prog-note"><span class="ic">→</span><p><b>{t["ffg_b"]}.</b> {t["ffg_t"]} {ffg_links(lang)}</p></div>
     </div>
   </section>
 
@@ -1105,6 +1131,7 @@ def city_page(slug):
         {prog("c", "Complete", 5, t, slug == "praha")}
       </div>
       <div class="prog-note"><span class="ic">↻</span><p>{t["pr_note"]}</p></div>
+      {city_ffg(slug)}
     </div>
   </section>
 
